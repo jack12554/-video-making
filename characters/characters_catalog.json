@@ -1,0 +1,1019 @@
+{
+  "pack": "Roblox 70-Character Studio Pack",
+  "threeVersion": "r128",
+  "recommendedScaleInNeoVistaCity": 0.46,
+  "files": {
+    "engine": "characters/roblox_engine.js",
+    "presets": "characters/roblox_presets.js",
+    "aiGuide": "characters/AI_ANIMATION_GUIDE.md"
+  },
+  "totalCharacters": 70,
+  "categories": [
+    "Action",
+    "Everyday",
+    "Fantasy",
+    "Fun",
+    "Horror",
+    "Jobs",
+    "School",
+    "Sports"
+  ],
+  "characters": [
+    {
+      "id": "Normal",
+      "category": "Everyday",
+      "hat": "hair",
+      "accessories": [],
+      "defaultFace": "Happy",
+      "tags": [
+        "classic",
+        "boy",
+        "hero"
+      ]
+    },
+    {
+      "id": "Casual_Boy",
+      "category": "Everyday",
+      "hat": "spiky",
+      "accessories": [
+        "backpack"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "boy",
+        "casual",
+        "street"
+      ]
+    },
+    {
+      "id": "Casual_Girl",
+      "category": "Everyday",
+      "hat": "longhair",
+      "accessories": [],
+      "defaultFace": "Cute",
+      "tags": [
+        "girl",
+        "casual",
+        "street"
+      ]
+    },
+    {
+      "id": "Desi_Uncle",
+      "category": "Everyday",
+      "hat": "bald_sides",
+      "accessories": [
+        "mustache",
+        "glasses"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "indian",
+        "uncle",
+        "desi"
+      ]
+    },
+    {
+      "id": "Chai_Wala",
+      "category": "Everyday",
+      "hat": "hair",
+      "accessories": [
+        "apron",
+        "mustache"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "indian",
+        "chai",
+        "vendor",
+        "desi"
+      ]
+    },
+    {
+      "id": "College_Boy",
+      "category": "Everyday",
+      "hat": "cap_back",
+      "accessories": [
+        "backpack"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "student",
+        "college",
+        "youth"
+      ]
+    },
+    {
+      "id": "College_Girl",
+      "category": "Everyday",
+      "hat": "ponytail",
+      "accessories": [
+        "glasses",
+        "backpack"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "student",
+        "college",
+        "girl"
+      ]
+    },
+    {
+      "id": "Rich_Businessman",
+      "category": "Everyday",
+      "hat": "hair",
+      "accessories": [
+        "tie",
+        "glasses"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "rich",
+        "suit",
+        "boss"
+      ]
+    },
+    {
+      "id": "Rich_Lady",
+      "category": "Everyday",
+      "hat": "bun",
+      "accessories": [
+        "scarf",
+        "gold_chain"
+      ],
+      "defaultFace": "Wink",
+      "tags": [
+        "rich",
+        "lady",
+        "fashion"
+      ]
+    },
+    {
+      "id": "Old_Grandpa",
+      "category": "Everyday",
+      "hat": "bald_sides",
+      "accessories": [
+        "beard",
+        "glasses"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "old",
+        "grandpa",
+        "elder"
+      ]
+    },
+    {
+      "id": "Old_Grandma",
+      "category": "Everyday",
+      "hat": "bun",
+      "accessories": [
+        "glasses",
+        "scarf"
+      ],
+      "defaultFace": "Cute",
+      "tags": [
+        "old",
+        "grandma",
+        "elder"
+      ]
+    },
+    {
+      "id": "Street_Skater",
+      "category": "Everyday",
+      "hat": "beanie",
+      "accessories": [
+        "headphones"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "skater",
+        "cool",
+        "teen"
+      ]
+    },
+    {
+      "id": "School_Boy",
+      "category": "School",
+      "hat": "hair",
+      "accessories": [
+        "tie",
+        "backpack"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "school",
+        "kid",
+        "uniform"
+      ]
+    },
+    {
+      "id": "School_Girl",
+      "category": "School",
+      "hat": "ponytail",
+      "accessories": [
+        "bowtie",
+        "backpack"
+      ],
+      "defaultFace": "Cute",
+      "tags": [
+        "school",
+        "girl",
+        "uniform"
+      ]
+    },
+    {
+      "id": "Class_Topper",
+      "category": "School",
+      "hat": "hair",
+      "accessories": [
+        "glasses",
+        "tie"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "nerd",
+        "topper",
+        "school"
+      ]
+    },
+    {
+      "id": "School_Bully",
+      "category": "School",
+      "hat": "spiky",
+      "accessories": [],
+      "defaultFace": "Angry",
+      "tags": [
+        "bully",
+        "school",
+        "rival"
+      ]
+    },
+    {
+      "id": "Math_Teacher",
+      "category": "School",
+      "hat": "hair",
+      "accessories": [
+        "glasses",
+        "tie",
+        "mustache"
+      ],
+      "defaultFace": "Angry",
+      "tags": [
+        "teacher",
+        "school",
+        "strict"
+      ]
+    },
+    {
+      "id": "Principal",
+      "category": "School",
+      "hat": "bald_sides",
+      "accessories": [
+        "glasses",
+        "bowtie"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "principal",
+        "school",
+        "boss"
+      ]
+    },
+    {
+      "id": "Sports_Captain",
+      "category": "School",
+      "hat": "cap",
+      "accessories": [
+        "badge"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "sports",
+        "school",
+        "captain"
+      ]
+    },
+    {
+      "id": "Naughty_Kid",
+      "category": "School",
+      "hat": "cap_back",
+      "accessories": [],
+      "defaultFace": "Tongue",
+      "tags": [
+        "kid",
+        "funny",
+        "prank"
+      ]
+    },
+    {
+      "id": "Police",
+      "category": "Jobs",
+      "hat": "none",
+      "accessories": [
+        "police_hat",
+        "badge",
+        "tie"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "police",
+        "cop",
+        "city"
+      ]
+    },
+    {
+      "id": "Traffic_Police",
+      "category": "Jobs",
+      "hat": "none",
+      "accessories": [
+        "police_hat",
+        "vest"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "traffic",
+        "police",
+        "road"
+      ]
+    },
+    {
+      "id": "SWAT_Officer",
+      "category": "Jobs",
+      "hat": "helmet",
+      "accessories": [
+        "armor_plate"
+      ],
+      "defaultFace": "Angry",
+      "tags": [
+        "swat",
+        "police",
+        "action"
+      ]
+    },
+    {
+      "id": "Firefighter",
+      "category": "Jobs",
+      "hat": "helmet",
+      "accessories": [
+        "vest",
+        "oxygen_tank"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "fire",
+        "rescue",
+        "hero"
+      ]
+    },
+    {
+      "id": "Doctor",
+      "category": "Jobs",
+      "hat": "hair",
+      "accessories": [
+        "stethoscope",
+        "medcross"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "doctor",
+        "hospital",
+        "medical"
+      ]
+    },
+    {
+      "id": "Nurse",
+      "category": "Jobs",
+      "hat": "ponytail",
+      "accessories": [
+        "medcross"
+      ],
+      "defaultFace": "Cute",
+      "tags": [
+        "nurse",
+        "hospital",
+        "medical"
+      ]
+    },
+    {
+      "id": "Surgeon",
+      "category": "Jobs",
+      "hat": "beanie",
+      "accessories": [
+        "glasses",
+        "medcross"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "surgeon",
+        "hospital"
+      ]
+    },
+    {
+      "id": "Chef",
+      "category": "Jobs",
+      "hat": "none",
+      "accessories": [
+        "chef_hat",
+        "apron",
+        "mustache"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "chef",
+        "cook",
+        "hotel"
+      ]
+    },
+    {
+      "id": "Waiter",
+      "category": "Jobs",
+      "hat": "hair",
+      "accessories": [
+        "bowtie",
+        "apron"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "waiter",
+        "restaurant"
+      ]
+    },
+    {
+      "id": "Delivery_Boy",
+      "category": "Jobs",
+      "hat": "cap",
+      "accessories": [
+        "backpack"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "delivery",
+        "rider",
+        "food"
+      ]
+    },
+    {
+      "id": "Construction_Worker",
+      "category": "Jobs",
+      "hat": "helmet",
+      "accessories": [
+        "vest"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "worker",
+        "builder",
+        "city"
+      ]
+    },
+    {
+      "id": "Mechanic",
+      "category": "Jobs",
+      "hat": "cap",
+      "accessories": [
+        "mustache"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "mechanic",
+        "garage",
+        "car"
+      ]
+    },
+    {
+      "id": "Cricketer",
+      "category": "Sports",
+      "hat": "cap",
+      "accessories": [
+        "bat"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "cricket",
+        "india",
+        "sports"
+      ]
+    },
+    {
+      "id": "Footballer",
+      "category": "Sports",
+      "hat": "spiky",
+      "accessories": [],
+      "defaultFace": "Happy",
+      "tags": [
+        "football",
+        "soccer",
+        "sports"
+      ]
+    },
+    {
+      "id": "Boxer",
+      "category": "Sports",
+      "hat": "spiky",
+      "accessories": [
+        "boxing_gloves"
+      ],
+      "defaultFace": "Rage",
+      "tags": [
+        "boxer",
+        "fight",
+        "ring"
+      ]
+    },
+    {
+      "id": "Karate_Master",
+      "category": "Sports",
+      "hat": "hair",
+      "accessories": [
+        "beard"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "karate",
+        "martial",
+        "sensei"
+      ]
+    },
+    {
+      "id": "Gym_Bro",
+      "category": "Sports",
+      "hat": "spiky",
+      "accessories": [
+        "headphones"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "gym",
+        "fitness",
+        "strong"
+      ]
+    },
+    {
+      "id": "Runner",
+      "category": "Sports",
+      "hat": "ponytail",
+      "accessories": [],
+      "defaultFace": "Happy",
+      "tags": [
+        "runner",
+        "athlete"
+      ]
+    },
+    {
+      "id": "Cyclist",
+      "category": "Sports",
+      "hat": "helmet",
+      "accessories": [
+        "glasses"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "cyclist",
+        "race"
+      ]
+    },
+    {
+      "id": "Swimmer",
+      "category": "Sports",
+      "hat": "beanie",
+      "accessories": [
+        "glasses"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "swimmer",
+        "beach",
+        "pool"
+      ]
+    },
+    {
+      "id": "Gangster_Boss",
+      "category": "Action",
+      "hat": "tophat",
+      "accessories": [
+        "gold_chain",
+        "mustache"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "gangster",
+        "mafia",
+        "villain"
+      ]
+    },
+    {
+      "id": "Bank_Robber",
+      "category": "Action",
+      "hat": "beanie",
+      "accessories": [
+        "ninja_mask",
+        "backpack"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "robber",
+        "thief",
+        "chase"
+      ]
+    },
+    {
+      "id": "Secret_Agent",
+      "category": "Action",
+      "hat": "hair",
+      "accessories": [
+        "tie"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "spy",
+        "agent",
+        "suit"
+      ]
+    },
+    {
+      "id": "Ninja",
+      "category": "Action",
+      "hat": "none",
+      "accessories": [
+        "ninja_mask",
+        "katana"
+      ],
+      "defaultFace": "Angry",
+      "tags": [
+        "ninja",
+        "stealth",
+        "sword"
+      ]
+    },
+    {
+      "id": "Samurai",
+      "category": "Action",
+      "hat": "helmet",
+      "accessories": [
+        "armor_plate",
+        "katana"
+      ],
+      "defaultFace": "Angry",
+      "tags": [
+        "samurai",
+        "warrior"
+      ]
+    },
+    {
+      "id": "Soldier",
+      "category": "Action",
+      "hat": "helmet",
+      "accessories": [
+        "vest",
+        "backpack"
+      ],
+      "defaultFace": "Angry",
+      "tags": [
+        "army",
+        "soldier",
+        "military"
+      ]
+    },
+    {
+      "id": "Bodyguard",
+      "category": "Action",
+      "hat": "bald_sides",
+      "accessories": [
+        "tie"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "guard",
+        "security",
+        "vip"
+      ]
+    },
+    {
+      "id": "Hacker",
+      "category": "Action",
+      "hat": "none",
+      "accessories": [
+        "hood",
+        "glasses"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "hacker",
+        "cyber",
+        "hoodie"
+      ]
+    },
+    {
+      "id": "Superhero",
+      "category": "Fantasy",
+      "hat": "hair",
+      "accessories": [
+        "cape"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "hero",
+        "super",
+        "cape"
+      ]
+    },
+    {
+      "id": "Speed_Hero",
+      "category": "Fantasy",
+      "hat": "helmet",
+      "accessories": [
+        "cape"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "flash",
+        "speed",
+        "hero"
+      ]
+    },
+    {
+      "id": "Iron_Bot",
+      "category": "Fantasy",
+      "hat": "helmet",
+      "accessories": [
+        "armor_plate"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "robot",
+        "mech",
+        "scifi"
+      ]
+    },
+    {
+      "id": "Astronaut",
+      "category": "Fantasy",
+      "hat": "none",
+      "accessories": [
+        "space_helmet"
+      ],
+      "defaultFace": "Starstruck",
+      "tags": [
+        "space",
+        "astronaut"
+      ]
+    },
+    {
+      "id": "Alien",
+      "category": "Fantasy",
+      "hat": "none",
+      "accessories": [
+        "antenna"
+      ],
+      "defaultFace": "Surprised",
+      "tags": [
+        "alien",
+        "ufo",
+        "scifi"
+      ]
+    },
+    {
+      "id": "Wizard",
+      "category": "Fantasy",
+      "hat": "none",
+      "accessories": [
+        "wizard_hat",
+        "beard",
+        "staff"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "wizard",
+        "magic"
+      ]
+    },
+    {
+      "id": "Knight",
+      "category": "Fantasy",
+      "hat": "helmet",
+      "accessories": [
+        "armor_plate",
+        "cape"
+      ],
+      "defaultFace": "Neutral",
+      "tags": [
+        "knight",
+        "castle",
+        "armor"
+      ]
+    },
+    {
+      "id": "Pirate",
+      "category": "Fantasy",
+      "hat": "none",
+      "accessories": [
+        "eyepatch",
+        "beard",
+        "scarf"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "pirate",
+        "sea",
+        "captain"
+      ]
+    },
+    {
+      "id": "King",
+      "category": "Fantasy",
+      "hat": "crown",
+      "accessories": [
+        "cape",
+        "beard"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "king",
+        "royal",
+        "crown"
+      ]
+    },
+    {
+      "id": "Queen",
+      "category": "Fantasy",
+      "hat": "crown",
+      "accessories": [
+        "cape",
+        "gold_chain"
+      ],
+      "defaultFace": "Love",
+      "tags": [
+        "queen",
+        "royal",
+        "princess"
+      ]
+    },
+    {
+      "id": "Ghost",
+      "category": "Horror",
+      "hat": "none",
+      "accessories": [
+        "hood"
+      ],
+      "defaultFace": "Scared",
+      "tags": [
+        "ghost",
+        "horror",
+        "bhoot"
+      ]
+    },
+    {
+      "id": "Zombie",
+      "category": "Horror",
+      "hat": "spiky",
+      "accessories": [],
+      "defaultFace": "Dead",
+      "tags": [
+        "zombie",
+        "horror",
+        "apocalypse"
+      ]
+    },
+    {
+      "id": "Vampire",
+      "category": "Horror",
+      "hat": "hair",
+      "accessories": [
+        "cape",
+        "bowtie"
+      ],
+      "defaultFace": "Smirk",
+      "tags": [
+        "vampire",
+        "dracula",
+        "horror"
+      ]
+    },
+    {
+      "id": "Skeleton",
+      "category": "Horror",
+      "hat": "none",
+      "accessories": [],
+      "defaultFace": "Dead",
+      "tags": [
+        "skeleton",
+        "horror",
+        "spooky"
+      ]
+    },
+    {
+      "id": "Scary_Clown",
+      "category": "Horror",
+      "hat": "spiky",
+      "accessories": [
+        "clown_nose",
+        "bowtie"
+      ],
+      "defaultFace": "Rage",
+      "tags": [
+        "clown",
+        "horror",
+        "scary"
+      ]
+    },
+    {
+      "id": "Shadow_Entity",
+      "category": "Horror",
+      "hat": "none",
+      "accessories": [
+        "horns",
+        "cape"
+      ],
+      "defaultFace": "Custom",
+      "tags": [
+        "shadow",
+        "demon",
+        "horror"
+      ]
+    },
+    {
+      "id": "YouTuber",
+      "category": "Fun",
+      "hat": "headphones",
+      "accessories": [],
+      "defaultFace": "Starstruck",
+      "tags": [
+        "youtuber",
+        "creator",
+        "vlog"
+      ]
+    },
+    {
+      "id": "Gamer_Pro",
+      "category": "Fun",
+      "hat": "headphones",
+      "accessories": [
+        "glasses"
+      ],
+      "defaultFace": "Big Grin",
+      "tags": [
+        "gamer",
+        "esports",
+        "neon"
+      ]
+    },
+    {
+      "id": "DJ_Star",
+      "category": "Fun",
+      "hat": "headphones",
+      "accessories": [
+        "gold_chain"
+      ],
+      "defaultFace": "Cool",
+      "tags": [
+        "dj",
+        "music",
+        "party"
+      ]
+    },
+    {
+      "id": "Rockstar",
+      "category": "Fun",
+      "hat": "spiky",
+      "accessories": [
+        "gold_chain"
+      ],
+      "defaultFace": "Tongue",
+      "tags": [
+        "rock",
+        "singer",
+        "music"
+      ]
+    },
+    {
+      "id": "Tourist",
+      "category": "Fun",
+      "hat": "cap",
+      "accessories": [
+        "backpack",
+        "glasses"
+      ],
+      "defaultFace": "Happy",
+      "tags": [
+        "tourist",
+        "beach",
+        "travel"
+      ]
+    },
+    {
+      "id": "Santa_Claus",
+      "category": "Fun",
+      "hat": "none",
+      "accessories": [
+        "santa_hat",
+        "beard"
+      ],
+      "defaultFace": "Laugh",
+      "tags": [
+        "santa",
+        "christmas",
+        "fun"
+      ]
+    }
+  ]
+}
