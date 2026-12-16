@@ -3,12 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Roblox Video Creator — 16:9 Starter Scene</title>
+  <title>Video Creator — 16:9 Starter Scene</title>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
   <script src="../maps/neovista_city.js"></script>
-  <script src="../characters/roblox_engine.js"></script>
-  <script src="../characters/roblox_presets.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -53,10 +51,23 @@
     // 1. Load NeoVista City (clear main avenue z = -10 for characters)
     const city = createNeoVistaCity(scene, { timeOfDay: 'day', clearRoadZ: [-10] });
 
-    // 2. Add 2 Roblox Characters
-    const p1 = createRobloxCharacter('Normal', { scale: 0.46, face: 'Happy', position: { x: 2, y: 0.09, z: -10 }, rotationY: Math.PI / 2 });
-    const p2 = createRobloxCharacter('Police', { scale: 0.46, face: 'Cool', position: { x: 8, y: 0.09, z: -10 }, rotationY: -Math.PI / 2 });
-    scene.add(p1.root, p2.root);
+    // 2. Add 2 rigged characters with animations (GLB ~15 MB each, loaded from jsDelivr)
+    const RAW = 'https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/';
+    const mixers = [];
+    function loadCharacter(slug, file, clipName, pos, rotY) {
+      new THREE.GLTFLoader().load(RAW + slug + '/' + file, (gltf) => {
+        const model = gltf.scene;
+        model.position.set(pos.x, pos.y, pos.z);
+        model.rotation.y = rotY;
+        scene.add(model);
+        const mixer = new THREE.AnimationMixer(model);
+        const clip = THREE.AnimationClip.findByName(gltf.animations, clipName);
+        mixer.clipAction(clip).play();
+        mixers.push(mixer);
+      });
+    }
+    loadCharacter('the_gangster', 'The_Gangster.glb', 'Walk', { x: 2, y: 0.09, z: -10 }, Math.PI / 2);
+    loadCharacter('the_adventurer', 'The_Adventurer.glb', 'Wave', { x: 8, y: 0.09, z: -10 }, -Math.PI / 2);
 
     // 3. Helper to load any .glb model with auto-height & ground alignment
     function loadGlbModel(url, targetHeight, pos, rotY) {
@@ -87,8 +98,7 @@
       const dt = Math.min(clock.getDelta(), 0.05);
       const t = clock.elapsedTime;
       city.update(dt, t);
-      p1.pose('Walk', t);
-      p2.pose('Wave', t);
+      mixers.forEach((m) => m.update(dt));
       renderer.render(scene, camera);
     })();
   </script>

@@ -1,0 +1,1594 @@
+{
+  "total": 261,
+  "note": "Same 261 clip names on every character. In Three.js use gltf.animations.find(a=>a.name===NAME) with AnimationMixer.",
+  "categories": {
+    "Locomotion": 11,
+    "Jump & Parkour": 12,
+    "Combat (unarmed)": 7,
+    "Shot reactions": 6,
+    "Sword": 5,
+    "Hit, Death & Get up": 9,
+    "Interaction & Carry": 10,
+    "Swimming": 6,
+    "Climbing & Vault": 5,
+    "Talk, Emotes & Dance": 21,
+    "Sit, Lie & Sleep": 5,
+    "Turns": 5,
+    "Pistol": 9,
+    "Rifle & Cover": 21,
+    "Vehicles: drive & ride": 24,
+    "Vehicles: board & alight": 36,
+    "Vehicles: stunts & crash": 25,
+    "Parachute": 4,
+    "Football": 29,
+    "Gym & Fitness": 11
+  },
+  "animations": [
+    {
+      "index": 0,
+      "name": "Idle",
+      "category": "Locomotion",
+      "duration": 3.2
+    },
+    {
+      "index": 1,
+      "name": "Walk",
+      "category": "Locomotion",
+      "duration": 1.07
+    },
+    {
+      "index": 2,
+      "name": "Run",
+      "category": "Locomotion",
+      "duration": 0.73
+    },
+    {
+      "index": 3,
+      "name": "Crouch idle",
+      "category": "Locomotion",
+      "duration": 3
+    },
+    {
+      "index": 4,
+      "name": "Model walk (catwalk)",
+      "category": "Locomotion",
+      "duration": 1.07
+    },
+    {
+      "index": 5,
+      "name": "Slouch walk",
+      "category": "Locomotion",
+      "duration": 1.12
+    },
+    {
+      "index": 6,
+      "name": "Walk backwards",
+      "category": "Locomotion",
+      "duration": 1.07
+    },
+    {
+      "index": 7,
+      "name": "Strafe left",
+      "category": "Locomotion",
+      "duration": 0.99
+    },
+    {
+      "index": 8,
+      "name": "Run leaning left",
+      "category": "Locomotion",
+      "duration": 0.66
+    },
+    {
+      "index": 9,
+      "name": "Strafe right",
+      "category": "Locomotion",
+      "duration": 0.99
+    },
+    {
+      "index": 10,
+      "name": "Run leaning right",
+      "category": "Locomotion",
+      "duration": 0.66
+    },
+    {
+      "index": 11,
+      "name": "Jump",
+      "category": "Jump & Parkour",
+      "duration": 2.8
+    },
+    {
+      "index": 12,
+      "name": "Jump (in air)",
+      "category": "Jump & Parkour",
+      "duration": 0.8
+    },
+    {
+      "index": 13,
+      "name": "Running jump",
+      "category": "Jump & Parkour",
+      "duration": 0.9
+    },
+    {
+      "index": 14,
+      "name": "Hit reaction",
+      "category": "Jump & Parkour",
+      "duration": 0.8
+    },
+    {
+      "index": 15,
+      "name": "Side dodge left",
+      "category": "Jump & Parkour",
+      "duration": 0.9
+    },
+    {
+      "index": 16,
+      "name": "Running slide",
+      "category": "Jump & Parkour",
+      "duration": 0.9
+    },
+    {
+      "index": 17,
+      "name": "Jump start",
+      "category": "Jump & Parkour",
+      "duration": 0.45
+    },
+    {
+      "index": 18,
+      "name": "Jump land",
+      "category": "Jump & Parkour",
+      "duration": 0.6
+    },
+    {
+      "index": 19,
+      "name": "Fall",
+      "category": "Jump & Parkour",
+      "duration": 1.9
+    },
+    {
+      "index": 20,
+      "name": "Forward roll",
+      "category": "Jump & Parkour",
+      "duration": 1.3
+    },
+    {
+      "index": 21,
+      "name": "Side dodge right",
+      "category": "Jump & Parkour",
+      "duration": 0.9
+    },
+    {
+      "index": 22,
+      "name": "Stumble and recover",
+      "category": "Jump & Parkour",
+      "duration": 1
+    },
+    {
+      "index": 23,
+      "name": "Low punch",
+      "category": "Combat (unarmed)",
+      "duration": 1.02
+    },
+    {
+      "index": 24,
+      "name": "Punch",
+      "category": "Combat (unarmed)",
+      "duration": 0.9
+    },
+    {
+      "index": 25,
+      "name": "Fighting stance",
+      "category": "Combat (unarmed)",
+      "duration": 2
+    },
+    {
+      "index": 26,
+      "name": "Punch combo (jab, cross, hook)",
+      "category": "Combat (unarmed)",
+      "duration": 1.6
+    },
+    {
+      "index": 27,
+      "name": "Front kick",
+      "category": "Combat (unarmed)",
+      "duration": 1.1
+    },
+    {
+      "index": 28,
+      "name": "Roundhouse kick",
+      "category": "Combat (unarmed)",
+      "duration": 1.4
+    },
+    {
+      "index": 29,
+      "name": "Block (unarmed)",
+      "category": "Combat (unarmed)",
+      "duration": 0.8
+    },
+    {
+      "index": 30,
+      "name": "Shot in the head",
+      "category": "Shot reactions",
+      "duration": 1.5
+    },
+    {
+      "index": 31,
+      "name": "Shot in the chest",
+      "category": "Shot reactions",
+      "duration": 2.6
+    },
+    {
+      "index": 32,
+      "name": "Shot in the back",
+      "category": "Shot reactions",
+      "duration": 1.9
+    },
+    {
+      "index": 33,
+      "name": "Shot in the stomach",
+      "category": "Shot reactions",
+      "duration": 2.8
+    },
+    {
+      "index": 34,
+      "name": "Shot in the arm",
+      "category": "Shot reactions",
+      "duration": 1.4
+    },
+    {
+      "index": 35,
+      "name": "Shot in the leg",
+      "category": "Shot reactions",
+      "duration": 1.8
+    },
+    {
+      "index": 36,
+      "name": "Sword idle (guard)",
+      "category": "Sword",
+      "duration": 3
+    },
+    {
+      "index": 37,
+      "name": "Sword slash",
+      "category": "Sword",
+      "duration": 1
+    },
+    {
+      "index": 38,
+      "name": "Sword block",
+      "category": "Sword",
+      "duration": 0.8
+    },
+    {
+      "index": 39,
+      "name": "Sword combo (three cuts)",
+      "category": "Sword",
+      "duration": 2.1
+    },
+    {
+      "index": 40,
+      "name": "Sword thrust",
+      "category": "Sword",
+      "duration": 1.1
+    },
+    {
+      "index": 41,
+      "name": "Hit from front",
+      "category": "Hit, Death & Get up",
+      "duration": 0.8
+    },
+    {
+      "index": 42,
+      "name": "Hit from back",
+      "category": "Hit, Death & Get up",
+      "duration": 0.8
+    },
+    {
+      "index": 43,
+      "name": "Hit from left",
+      "category": "Hit, Death & Get up",
+      "duration": 0.8
+    },
+    {
+      "index": 44,
+      "name": "Hit from right",
+      "category": "Hit, Death & Get up",
+      "duration": 0.8
+    },
+    {
+      "index": 45,
+      "name": "Knockdown",
+      "category": "Hit, Death & Get up",
+      "duration": 1.4
+    },
+    {
+      "index": 46,
+      "name": "Death (fall forward)",
+      "category": "Hit, Death & Get up",
+      "duration": 1.7
+    },
+    {
+      "index": 47,
+      "name": "Death (fall backward)",
+      "category": "Hit, Death & Get up",
+      "duration": 1.8
+    },
+    {
+      "index": 48,
+      "name": "Get up (from back)",
+      "category": "Hit, Death & Get up",
+      "duration": 2.2
+    },
+    {
+      "index": 49,
+      "name": "Get up (from front)",
+      "category": "Hit, Death & Get up",
+      "duration": 2.2
+    },
+    {
+      "index": 50,
+      "name": "Pick up (ground)",
+      "category": "Interaction & Carry",
+      "duration": 3.4
+    },
+    {
+      "index": 51,
+      "name": "Use / press",
+      "category": "Interaction & Carry",
+      "duration": 1.65
+    },
+    {
+      "index": 52,
+      "name": "Push",
+      "category": "Interaction & Carry",
+      "duration": 2.6
+    },
+    {
+      "index": 53,
+      "name": "Put down / drop (ground)",
+      "category": "Interaction & Carry",
+      "duration": 3.4
+    },
+    {
+      "index": 54,
+      "name": "Open door",
+      "category": "Interaction & Carry",
+      "duration": 2.8
+    },
+    {
+      "index": 55,
+      "name": "Carry idle",
+      "category": "Interaction & Carry",
+      "duration": 3.6
+    },
+    {
+      "index": 56,
+      "name": "Carry walk",
+      "category": "Interaction & Carry",
+      "duration": 1.27
+    },
+    {
+      "index": 57,
+      "name": "Head-load idle",
+      "category": "Interaction & Carry",
+      "duration": 3.6
+    },
+    {
+      "index": 58,
+      "name": "Head-load walk",
+      "category": "Interaction & Carry",
+      "duration": 1.2
+    },
+    {
+      "index": 59,
+      "name": "Handshake",
+      "category": "Interaction & Carry",
+      "duration": 2.6
+    },
+    {
+      "index": 60,
+      "name": "Tread water",
+      "category": "Swimming",
+      "duration": 2
+    },
+    {
+      "index": 61,
+      "name": "Swim forward (front crawl)",
+      "category": "Swimming",
+      "duration": 1.4
+    },
+    {
+      "index": 62,
+      "name": "Swim breaststroke",
+      "category": "Swimming",
+      "duration": 1.6
+    },
+    {
+      "index": 63,
+      "name": "Swim backstroke",
+      "category": "Swimming",
+      "duration": 1.5
+    },
+    {
+      "index": 64,
+      "name": "Dive into water",
+      "category": "Swimming",
+      "duration": 2
+    },
+    {
+      "index": 65,
+      "name": "Climb out of water",
+      "category": "Swimming",
+      "duration": 2.4
+    },
+    {
+      "index": 66,
+      "name": "Climb ladder up",
+      "category": "Climbing & Vault",
+      "duration": 1.2
+    },
+    {
+      "index": 67,
+      "name": "Climb ladder down",
+      "category": "Climbing & Vault",
+      "duration": 1.37
+    },
+    {
+      "index": 68,
+      "name": "Vault over obstacle",
+      "category": "Climbing & Vault",
+      "duration": 1.2
+    },
+    {
+      "index": 69,
+      "name": "Ledge hang",
+      "category": "Climbing & Vault",
+      "duration": 2.4
+    },
+    {
+      "index": 70,
+      "name": "Climb up ledge",
+      "category": "Climbing & Vault",
+      "duration": 2.8
+    },
+    {
+      "index": 71,
+      "name": "Talk with gestures",
+      "category": "Talk, Emotes & Dance",
+      "duration": 4
+    },
+    {
+      "index": 72,
+      "name": "Phone call",
+      "category": "Talk, Emotes & Dance",
+      "duration": 5
+    },
+    {
+      "index": 73,
+      "name": "Texting",
+      "category": "Talk, Emotes & Dance",
+      "duration": 3
+    },
+    {
+      "index": 74,
+      "name": "Take a picture",
+      "category": "Talk, Emotes & Dance",
+      "duration": 4.4
+    },
+    {
+      "index": 75,
+      "name": "Lean on wall",
+      "category": "Talk, Emotes & Dance",
+      "duration": 4
+    },
+    {
+      "index": 76,
+      "name": "Look around",
+      "category": "Talk, Emotes & Dance",
+      "duration": 6
+    },
+    {
+      "index": 77,
+      "name": "Sweep",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1.6
+    },
+    {
+      "index": 78,
+      "name": "Write on the board",
+      "category": "Talk, Emotes & Dance",
+      "duration": 4
+    },
+    {
+      "index": 79,
+      "name": "Point at the board",
+      "category": "Talk, Emotes & Dance",
+      "duration": 2
+    },
+    {
+      "index": 80,
+      "name": "Wave",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1.6
+    },
+    {
+      "index": 81,
+      "name": "Cheer",
+      "category": "Talk, Emotes & Dance",
+      "duration": 0.8
+    },
+    {
+      "index": 82,
+      "name": "Laugh",
+      "category": "Talk, Emotes & Dance",
+      "duration": 4.8
+    },
+    {
+      "index": 83,
+      "name": "Laugh hard",
+      "category": "Talk, Emotes & Dance",
+      "duration": 5.59
+    },
+    {
+      "index": 84,
+      "name": "Talk",
+      "category": "Talk, Emotes & Dance",
+      "duration": 6.4
+    },
+    {
+      "index": 85,
+      "name": "Cry",
+      "category": "Talk, Emotes & Dance",
+      "duration": 2.97
+    },
+    {
+      "index": 86,
+      "name": "Clap",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1
+    },
+    {
+      "index": 87,
+      "name": "Point",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1.4
+    },
+    {
+      "index": 88,
+      "name": "Thumbs up",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1.2
+    },
+    {
+      "index": 89,
+      "name": "Bow",
+      "category": "Talk, Emotes & Dance",
+      "duration": 2.4
+    },
+    {
+      "index": 90,
+      "name": "Dance (groove)",
+      "category": "Talk, Emotes & Dance",
+      "duration": 2
+    },
+    {
+      "index": 91,
+      "name": "Dance (party bounce)",
+      "category": "Talk, Emotes & Dance",
+      "duration": 1
+    },
+    {
+      "index": 92,
+      "name": "Sit down (chair)",
+      "category": "Sit, Lie & Sleep",
+      "duration": 2
+    },
+    {
+      "index": 93,
+      "name": "Sit idle (chair)",
+      "category": "Sit, Lie & Sleep",
+      "duration": 1.62
+    },
+    {
+      "index": 94,
+      "name": "Stand up (chair)",
+      "category": "Sit, Lie & Sleep",
+      "duration": 2
+    },
+    {
+      "index": 95,
+      "name": "Lie down",
+      "category": "Sit, Lie & Sleep",
+      "duration": 2.6
+    },
+    {
+      "index": 96,
+      "name": "Sleep",
+      "category": "Sit, Lie & Sleep",
+      "duration": 4.8
+    },
+    {
+      "index": 97,
+      "name": "Turn left 45°",
+      "category": "Turns",
+      "duration": 0.95
+    },
+    {
+      "index": 98,
+      "name": "Turn left 90°",
+      "category": "Turns",
+      "duration": 0.95
+    },
+    {
+      "index": 99,
+      "name": "Turn right 45°",
+      "category": "Turns",
+      "duration": 0.95
+    },
+    {
+      "index": 100,
+      "name": "Turn right 90°",
+      "category": "Turns",
+      "duration": 0.95
+    },
+    {
+      "index": 101,
+      "name": "Full turn 360°",
+      "category": "Turns",
+      "duration": 3.6
+    },
+    {
+      "index": 102,
+      "name": "Pistol idle (low ready)",
+      "category": "Pistol",
+      "duration": 3
+    },
+    {
+      "index": 103,
+      "name": "Pistol aim",
+      "category": "Pistol",
+      "duration": 2.5
+    },
+    {
+      "index": 104,
+      "name": "Pistol fire",
+      "category": "Pistol",
+      "duration": 0.5
+    },
+    {
+      "index": 105,
+      "name": "Pistol aim (one hand)",
+      "category": "Pistol",
+      "duration": 2.5
+    },
+    {
+      "index": 106,
+      "name": "Pistol walk",
+      "category": "Pistol",
+      "duration": 1.07
+    },
+    {
+      "index": 107,
+      "name": "Pistol run",
+      "category": "Pistol",
+      "duration": 0.73
+    },
+    {
+      "index": 108,
+      "name": "Pistol sprint",
+      "category": "Pistol",
+      "duration": 0.6
+    },
+    {
+      "index": 109,
+      "name": "Pistol strafe left",
+      "category": "Pistol",
+      "duration": 0.99
+    },
+    {
+      "index": 110,
+      "name": "Pistol strafe right",
+      "category": "Pistol",
+      "duration": 0.99
+    },
+    {
+      "index": 111,
+      "name": "Rifle idle (low ready)",
+      "category": "Rifle & Cover",
+      "duration": 3
+    },
+    {
+      "index": 112,
+      "name": "Rifle aim idle",
+      "category": "Rifle & Cover",
+      "duration": 2.5
+    },
+    {
+      "index": 113,
+      "name": "Rifle fire (single)",
+      "category": "Rifle & Cover",
+      "duration": 0.45
+    },
+    {
+      "index": 114,
+      "name": "Rifle fire (full auto)",
+      "category": "Rifle & Cover",
+      "duration": 0.4
+    },
+    {
+      "index": 115,
+      "name": "Rifle reload",
+      "category": "Rifle & Cover",
+      "duration": 2.2
+    },
+    {
+      "index": 116,
+      "name": "Rifle walk (aiming)",
+      "category": "Rifle & Cover",
+      "duration": 1.07
+    },
+    {
+      "index": 117,
+      "name": "Rifle walk back (aiming)",
+      "category": "Rifle & Cover",
+      "duration": 1.07
+    },
+    {
+      "index": 118,
+      "name": "Rifle strafe left (aiming)",
+      "category": "Rifle & Cover",
+      "duration": 0.99
+    },
+    {
+      "index": 119,
+      "name": "Rifle strafe right (aiming)",
+      "category": "Rifle & Cover",
+      "duration": 0.99
+    },
+    {
+      "index": 120,
+      "name": "Rifle run",
+      "category": "Rifle & Cover",
+      "duration": 0.73
+    },
+    {
+      "index": 121,
+      "name": "Rifle sprint",
+      "category": "Rifle & Cover",
+      "duration": 0.6
+    },
+    {
+      "index": 122,
+      "name": "Crouch aim idle",
+      "category": "Rifle & Cover",
+      "duration": 2.5
+    },
+    {
+      "index": 123,
+      "name": "Crouch walk (aiming)",
+      "category": "Rifle & Cover",
+      "duration": 1.2
+    },
+    {
+      "index": 124,
+      "name": "Throw grenade",
+      "category": "Rifle & Cover",
+      "duration": 2.2
+    },
+    {
+      "index": 125,
+      "name": "Take cover",
+      "category": "Rifle & Cover",
+      "duration": 1.2
+    },
+    {
+      "index": 126,
+      "name": "Cover idle",
+      "category": "Rifle & Cover",
+      "duration": 3.2
+    },
+    {
+      "index": 127,
+      "name": "Cover fire (pop up)",
+      "category": "Rifle & Cover",
+      "duration": 2.4
+    },
+    {
+      "index": 128,
+      "name": "Rifle hit from front",
+      "category": "Rifle & Cover",
+      "duration": 0.8
+    },
+    {
+      "index": 129,
+      "name": "Rifle hit from back",
+      "category": "Rifle & Cover",
+      "duration": 0.8
+    },
+    {
+      "index": 130,
+      "name": "Rifle death (fall forward)",
+      "category": "Rifle & Cover",
+      "duration": 1.7
+    },
+    {
+      "index": 131,
+      "name": "Rifle death (fall backward)",
+      "category": "Rifle & Cover",
+      "duration": 1.8
+    },
+    {
+      "index": 132,
+      "name": "Drive car",
+      "category": "Vehicles: drive & ride",
+      "duration": 4
+    },
+    {
+      "index": 133,
+      "name": "Sit (passenger)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 134,
+      "name": "Drive modern sports car",
+      "category": "Vehicles: drive & ride",
+      "duration": 4
+    },
+    {
+      "index": 135,
+      "name": "Sit (sports car passenger)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 136,
+      "name": "Drive SUV",
+      "category": "Vehicles: drive & ride",
+      "duration": 4
+    },
+    {
+      "index": 137,
+      "name": "Sit (SUV passenger)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 138,
+      "name": "Drive pickup truck",
+      "category": "Vehicles: drive & ride",
+      "duration": 4
+    },
+    {
+      "index": 139,
+      "name": "Sit (pickup passenger)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 140,
+      "name": "Drive military tank",
+      "category": "Vehicles: drive & ride",
+      "duration": 4
+    },
+    {
+      "index": 141,
+      "name": "Fire tank machine gun",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 142,
+      "name": "Taxi jet on runway",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 143,
+      "name": "Pilot jet (fly / taxi)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 144,
+      "name": "Take off jet",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 145,
+      "name": "Land jet",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 146,
+      "name": "Bail out of jet with parachute",
+      "category": "Vehicles: drive & ride",
+      "duration": 2.6
+    },
+    {
+      "index": 147,
+      "name": "Ride bicycle",
+      "category": "Vehicles: drive & ride",
+      "duration": 1
+    },
+    {
+      "index": 148,
+      "name": "Ride motorcycle",
+      "category": "Vehicles: drive & ride",
+      "duration": 3
+    },
+    {
+      "index": 149,
+      "name": "Ride horse (trot)",
+      "category": "Vehicles: drive & ride",
+      "duration": 0.8
+    },
+    {
+      "index": 150,
+      "name": "Paddle canoe",
+      "category": "Vehicles: drive & ride",
+      "duration": 1.8
+    },
+    {
+      "index": 151,
+      "name": "Paddle kayak",
+      "category": "Vehicles: drive & ride",
+      "duration": 1.6
+    },
+    {
+      "index": 152,
+      "name": "Row boat",
+      "category": "Vehicles: drive & ride",
+      "duration": 2.4
+    },
+    {
+      "index": 153,
+      "name": "Drive boat (helm)",
+      "category": "Vehicles: drive & ride",
+      "duration": 5
+    },
+    {
+      "index": 154,
+      "name": "Pilot helicopter (fly / hover)",
+      "category": "Vehicles: drive & ride",
+      "duration": 6
+    },
+    {
+      "index": 155,
+      "name": "Jump from helicopter with parachute",
+      "category": "Vehicles: drive & ride",
+      "duration": 2.6
+    },
+    {
+      "index": 156,
+      "name": "Board bicycle",
+      "category": "Vehicles: board & alight",
+      "duration": 1.6
+    },
+    {
+      "index": 157,
+      "name": "Alight from bicycle",
+      "category": "Vehicles: board & alight",
+      "duration": 1.6
+    },
+    {
+      "index": 158,
+      "name": "Board convertible (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 1.8
+    },
+    {
+      "index": 159,
+      "name": "Alight from convertible (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 1.8
+    },
+    {
+      "index": 160,
+      "name": "Board convertible (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 1.8
+    },
+    {
+      "index": 161,
+      "name": "Alight from convertible (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 1.8
+    },
+    {
+      "index": 162,
+      "name": "Board sports car (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 163,
+      "name": "Alight from sports car (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 164,
+      "name": "Board sports car (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 165,
+      "name": "Alight from sports car (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 166,
+      "name": "Board SUV (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 167,
+      "name": "Alight from SUV (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 168,
+      "name": "Board SUV (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 169,
+      "name": "Alight from SUV (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 170,
+      "name": "Board motorcycle",
+      "category": "Vehicles: board & alight",
+      "duration": 1.7
+    },
+    {
+      "index": 171,
+      "name": "Alight from motorcycle",
+      "category": "Vehicles: board & alight",
+      "duration": 1.7
+    },
+    {
+      "index": 172,
+      "name": "Board horse",
+      "category": "Vehicles: board & alight",
+      "duration": 2.2
+    },
+    {
+      "index": 173,
+      "name": "Alight from horse",
+      "category": "Vehicles: board & alight",
+      "duration": 2.2
+    },
+    {
+      "index": 174,
+      "name": "Board canoe",
+      "category": "Vehicles: board & alight",
+      "duration": 1.9
+    },
+    {
+      "index": 175,
+      "name": "Alight from canoe",
+      "category": "Vehicles: board & alight",
+      "duration": 1.9
+    },
+    {
+      "index": 176,
+      "name": "Board kayak",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 177,
+      "name": "Alight from kayak",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 178,
+      "name": "Board rowing boat",
+      "category": "Vehicles: board & alight",
+      "duration": 1.9
+    },
+    {
+      "index": 179,
+      "name": "Alight from rowing boat",
+      "category": "Vehicles: board & alight",
+      "duration": 1.9
+    },
+    {
+      "index": 180,
+      "name": "Board motorboat",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 181,
+      "name": "Alight from motorboat",
+      "category": "Vehicles: board & alight",
+      "duration": 2
+    },
+    {
+      "index": 182,
+      "name": "Board pickup (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 183,
+      "name": "Alight from pickup (driver)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 184,
+      "name": "Board pickup (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 185,
+      "name": "Alight from pickup (passenger)",
+      "category": "Vehicles: board & alight",
+      "duration": 2.1
+    },
+    {
+      "index": 186,
+      "name": "Board tank",
+      "category": "Vehicles: board & alight",
+      "duration": 4.2
+    },
+    {
+      "index": 187,
+      "name": "Alight from tank",
+      "category": "Vehicles: board & alight",
+      "duration": 4.2
+    },
+    {
+      "index": 188,
+      "name": "Board jet cockpit",
+      "category": "Vehicles: board & alight",
+      "duration": 2.8
+    },
+    {
+      "index": 189,
+      "name": "Alight from jet cockpit",
+      "category": "Vehicles: board & alight",
+      "duration": 2.8
+    },
+    {
+      "index": 190,
+      "name": "Board helicopter",
+      "category": "Vehicles: board & alight",
+      "duration": 2.2
+    },
+    {
+      "index": 191,
+      "name": "Alight from helicopter",
+      "category": "Vehicles: board & alight",
+      "duration": 2.2
+    },
+    {
+      "index": 192,
+      "name": "Tumble bicycle (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 193,
+      "name": "Tumble car (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 194,
+      "name": "Tumble sports car (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 195,
+      "name": "Tumble suv (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 196,
+      "name": "Tumble pickup (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 197,
+      "name": "Tumble motorcycle (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 198,
+      "name": "Tumble tank (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 199,
+      "name": "Tumble canoe (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 200,
+      "name": "Tumble kayak (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 201,
+      "name": "Tumble rowboat (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 202,
+      "name": "Tumble motorboat (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 203,
+      "name": "Tumble helicopter (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 204,
+      "name": "Tumble jet (stunt roll)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3
+    },
+    {
+      "index": 205,
+      "name": "Crash and roll out (car)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 206,
+      "name": "Crash and fall down (car)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 207,
+      "name": "Crash and roll out (sports car)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 208,
+      "name": "Crash and fall down (sports car)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 209,
+      "name": "Crash and roll out (suv)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 210,
+      "name": "Crash and fall down (suv)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 211,
+      "name": "Crash and roll out (pickup)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 212,
+      "name": "Crash and fall down (pickup)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 213,
+      "name": "Crash and roll out (motorcycle)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 214,
+      "name": "Crash and fall down (motorcycle)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 215,
+      "name": "Crash and roll out (bicycle)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.6
+    },
+    {
+      "index": 216,
+      "name": "Crash and fall down (bicycle)",
+      "category": "Vehicles: stunts & crash",
+      "duration": 3.4
+    },
+    {
+      "index": 217,
+      "name": "Skydive (free fall)",
+      "category": "Parachute",
+      "duration": 3
+    },
+    {
+      "index": 218,
+      "name": "Activate parachute (deploy)",
+      "category": "Parachute",
+      "duration": 2.4
+    },
+    {
+      "index": 219,
+      "name": "Use parachute (glide)",
+      "category": "Parachute",
+      "duration": 3
+    },
+    {
+      "index": 220,
+      "name": "Land parachute",
+      "category": "Parachute",
+      "duration": 3
+    },
+    {
+      "index": 221,
+      "name": "Shoot (football)",
+      "category": "Football",
+      "duration": 0.95
+    },
+    {
+      "index": 222,
+      "name": "Pass (straight)",
+      "category": "Football",
+      "duration": 0.7
+    },
+    {
+      "index": 223,
+      "name": "Side pass left (inside foot)",
+      "category": "Football",
+      "duration": 0.75
+    },
+    {
+      "index": 224,
+      "name": "Side pass forward (inside foot)",
+      "category": "Football",
+      "duration": 0.75
+    },
+    {
+      "index": 225,
+      "name": "Side pass right (inside foot)",
+      "category": "Football",
+      "duration": 0.75
+    },
+    {
+      "index": 226,
+      "name": "Slide tackle",
+      "category": "Football",
+      "duration": 1.25
+    },
+    {
+      "index": 227,
+      "name": "Goalkeeper ready",
+      "category": "Football",
+      "duration": 0.9
+    },
+    {
+      "index": 228,
+      "name": "Goalkeeper catch",
+      "category": "Football",
+      "duration": 0.9
+    },
+    {
+      "index": 229,
+      "name": "Goalkeeper dive left",
+      "category": "Football",
+      "duration": 1.7
+    },
+    {
+      "index": 230,
+      "name": "Goalkeeper dive right",
+      "category": "Football",
+      "duration": 1.7
+    },
+    {
+      "index": 231,
+      "name": "Goalkeeper low dive left",
+      "category": "Football",
+      "duration": 1.7
+    },
+    {
+      "index": 232,
+      "name": "Goalkeeper low dive right",
+      "category": "Football",
+      "duration": 1.7
+    },
+    {
+      "index": 233,
+      "name": "Receive ball (inside foot)",
+      "category": "Football",
+      "duration": 0.7
+    },
+    {
+      "index": 234,
+      "name": "Chest control",
+      "category": "Football",
+      "duration": 0.9
+    },
+    {
+      "index": 235,
+      "name": "Header",
+      "category": "Football",
+      "duration": 0.8
+    },
+    {
+      "index": 236,
+      "name": "Jumping header",
+      "category": "Football",
+      "duration": 1.1
+    },
+    {
+      "index": 237,
+      "name": "Standing tackle",
+      "category": "Football",
+      "duration": 0.85
+    },
+    {
+      "index": 238,
+      "name": "Goalkeeper punch",
+      "category": "Football",
+      "duration": 0.9
+    },
+    {
+      "index": 239,
+      "name": "Defensive wall (stance)",
+      "category": "Football",
+      "duration": 1.4
+    },
+    {
+      "index": 240,
+      "name": "Defensive wall (jump)",
+      "category": "Football",
+      "duration": 0.85
+    },
+    {
+      "index": 241,
+      "name": "Pick up ball",
+      "category": "Football",
+      "duration": 1.5
+    },
+    {
+      "index": 242,
+      "name": "Bounce ball",
+      "category": "Football",
+      "duration": 0.7
+    },
+    {
+      "index": 243,
+      "name": "Side throw (right hand)",
+      "category": "Football",
+      "duration": 1.1
+    },
+    {
+      "index": 244,
+      "name": "Side throw (left hand)",
+      "category": "Football",
+      "duration": 1.1
+    },
+    {
+      "index": 245,
+      "name": "Two-hand throw forward",
+      "category": "Football",
+      "duration": 1.3
+    },
+    {
+      "index": 246,
+      "name": "Throw-in (overhead)",
+      "category": "Football",
+      "duration": 1.5
+    },
+    {
+      "index": 247,
+      "name": "Low throw (right hand)",
+      "category": "Football",
+      "duration": 1.4
+    },
+    {
+      "index": 248,
+      "name": "Low throw (left hand)",
+      "category": "Football",
+      "duration": 1.4
+    },
+    {
+      "index": 249,
+      "name": "Siu celebration",
+      "category": "Football",
+      "duration": 2.4
+    },
+    {
+      "index": 250,
+      "name": "Squat",
+      "category": "Gym & Fitness",
+      "duration": 2.2
+    },
+    {
+      "index": 251,
+      "name": "Lunges (alternating)",
+      "category": "Gym & Fitness",
+      "duration": 3.2
+    },
+    {
+      "index": 252,
+      "name": "High knees",
+      "category": "Gym & Fitness",
+      "duration": 0.7
+    },
+    {
+      "index": 253,
+      "name": "Push-ups",
+      "category": "Gym & Fitness",
+      "duration": 1.8
+    },
+    {
+      "index": 254,
+      "name": "Plank",
+      "category": "Gym & Fitness",
+      "duration": 4
+    },
+    {
+      "index": 255,
+      "name": "Sit-ups",
+      "category": "Gym & Fitness",
+      "duration": 2.4
+    },
+    {
+      "index": 256,
+      "name": "Coach: clap and point",
+      "category": "Gym & Fitness",
+      "duration": 2.4
+    },
+    {
+      "index": 257,
+      "name": "Dumbbell curls",
+      "category": "Gym & Fitness",
+      "duration": 2.4
+    },
+    {
+      "index": 258,
+      "name": "Kettlebell swing",
+      "category": "Gym & Fitness",
+      "duration": 1.6
+    },
+    {
+      "index": 259,
+      "name": "Barbell back squat",
+      "category": "Gym & Fitness",
+      "duration": 2.8
+    },
+    {
+      "index": 260,
+      "name": "Deadlift",
+      "category": "Gym & Fitness",
+      "duration": 3.2
+    }
+  ]
+}

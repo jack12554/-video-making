@@ -9,7 +9,7 @@ Roblox-video-creator/
 ├── catalog.json          # Master index of all assets (always read this first!)
 ├── README.md             # Guide for humans & AI agents
 ├── maps/                 # Complete 3D worlds (.js)
-├── characters/           # 70-character Roblox pack (roblox_engine.js + roblox_presets.js + AI_ANIMATION_GUIDE.md)
+├── characters/           # rigged GLB characters, 261 animations each (see characters/README.md + animations.json)
 ├── buildings/            # Houses, schools, shops, towers (.glb or .js)
 ├── vehicles/             # Cars, buses, bikes, planes (.glb or .js)
 ├── props/                # Trees, furniture, street props (.glb or .js)
@@ -47,6 +47,6 @@ When generating a 3D animated video from this repository:
    - `const city = createNeoVistaCity(scene, { timeOfDay: 'day', clearRoadZ: [-10] });`
    - `const village = createSundarpurVillage(scene, { timeOfDay: 'golden', weather: 'clear' });` (use `village.getTerrainHeight(x, z)` for ground placement)
    - `const lot = createApexParking(scene, { timeOfDay: 'sunset', includeParkedCars: true });`
-   - `const hero = createRobloxCharacter('Normal', { scale: 0.46, face: 'Happy' });`
+   - Characters are `.glb` files with 261 animations: load with `GLTFLoader` + `AnimationMixer` (see `characters/README.md`; each file is ~15 MB, so the jsDelivr URL works).
 4. **Auto-fit `.glb` models** using `THREE.Box3`: scale uniformly so model height equals `targetHeight` and shift `position.y` so its bounding-box minimum sits cleanly on `groundY`.
 5. **Respect `clearRoadZ`** when placing characters on city roads so background traffic never clips through characters.

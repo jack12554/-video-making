@@ -1,1019 +1,169 @@
 {
-  "pack": "Roblox 70-Character Studio Pack",
-  "threeVersion": "r128",
-  "recommendedScaleInNeoVistaCity": 0.46,
-  "files": {
-    "engine": "characters/roblox_engine.js",
-    "presets": "characters/roblox_presets.js",
-    "aiGuide": "characters/AI_ANIMATION_GUIDE.md"
-  },
-  "totalCharacters": 70,
-  "categories": [
-    "Action",
-    "Everyday",
-    "Fantasy",
-    "Fun",
-    "Horror",
-    "Jobs",
-    "School",
-    "Sports"
-  ],
+  "pack": "Ara 3D rigged characters",
+  "totalCharacters": 5,
+  "animationsPerCharacter": 261,
+  "animationsIndex": "characters/animations.json",
+  "guide": "characters/README.md",
+  "sizeNote": "Each GLB is ~15-18 MB (animations optimised, 261 clips kept). Served via jsDelivr CDN (url); rawUrl is a fallback. jsDelivr caches @main for ~12h.",
   "characters": [
     {
-      "id": "Normal",
-      "category": "Everyday",
-      "hat": "hair",
-      "accessories": [],
-      "defaultFace": "Happy",
-      "tags": [
-        "classic",
-        "boy",
-        "hero"
-      ]
-    },
-    {
-      "id": "Casual_Boy",
-      "category": "Everyday",
-      "hat": "spiky",
-      "accessories": [
-        "backpack"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "boy",
-        "casual",
-        "street"
-      ]
-    },
-    {
-      "id": "Casual_Girl",
-      "category": "Everyday",
-      "hat": "longhair",
-      "accessories": [],
-      "defaultFace": "Cute",
-      "tags": [
-        "girl",
-        "casual",
-        "street"
-      ]
-    },
-    {
-      "id": "Desi_Uncle",
-      "category": "Everyday",
-      "hat": "bald_sides",
-      "accessories": [
-        "mustache",
-        "glasses"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "indian",
-        "uncle",
-        "desi"
-      ]
-    },
-    {
-      "id": "Chai_Wala",
-      "category": "Everyday",
-      "hat": "hair",
-      "accessories": [
-        "apron",
-        "mustache"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "indian",
-        "chai",
-        "vendor",
-        "desi"
-      ]
-    },
-    {
-      "id": "College_Boy",
-      "category": "Everyday",
-      "hat": "cap_back",
-      "accessories": [
-        "backpack"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "student",
-        "college",
-        "youth"
-      ]
-    },
-    {
-      "id": "College_Girl",
-      "category": "Everyday",
-      "hat": "ponytail",
-      "accessories": [
-        "glasses",
-        "backpack"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "student",
-        "college",
-        "girl"
-      ]
-    },
-    {
-      "id": "Rich_Businessman",
-      "category": "Everyday",
-      "hat": "hair",
-      "accessories": [
-        "tie",
-        "glasses"
-      ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "rich",
-        "suit",
-        "boss"
-      ]
-    },
-    {
-      "id": "Rich_Lady",
-      "category": "Everyday",
-      "hat": "bun",
-      "accessories": [
-        "scarf",
-        "gold_chain"
-      ],
-      "defaultFace": "Wink",
-      "tags": [
-        "rich",
-        "lady",
-        "fashion"
-      ]
-    },
-    {
-      "id": "Old_Grandpa",
-      "category": "Everyday",
-      "hat": "bald_sides",
-      "accessories": [
-        "beard",
-        "glasses"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "old",
-        "grandpa",
-        "elder"
-      ]
-    },
-    {
-      "id": "Old_Grandma",
-      "category": "Everyday",
-      "hat": "bun",
-      "accessories": [
-        "glasses",
-        "scarf"
-      ],
-      "defaultFace": "Cute",
-      "tags": [
-        "old",
-        "grandma",
-        "elder"
-      ]
-    },
-    {
-      "id": "Street_Skater",
-      "category": "Everyday",
-      "hat": "beanie",
-      "accessories": [
-        "headphones"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "skater",
-        "cool",
-        "teen"
-      ]
-    },
-    {
-      "id": "School_Boy",
-      "category": "School",
-      "hat": "hair",
-      "accessories": [
-        "tie",
-        "backpack"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "school",
-        "kid",
-        "uniform"
-      ]
-    },
-    {
-      "id": "School_Girl",
-      "category": "School",
-      "hat": "ponytail",
-      "accessories": [
-        "bowtie",
-        "backpack"
-      ],
-      "defaultFace": "Cute",
-      "tags": [
-        "school",
-        "girl",
-        "uniform"
-      ]
-    },
-    {
-      "id": "Class_Topper",
-      "category": "School",
-      "hat": "hair",
-      "accessories": [
-        "glasses",
-        "tie"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "nerd",
-        "topper",
-        "school"
-      ]
-    },
-    {
-      "id": "School_Bully",
-      "category": "School",
-      "hat": "spiky",
-      "accessories": [],
-      "defaultFace": "Angry",
-      "tags": [
-        "bully",
-        "school",
-        "rival"
-      ]
-    },
-    {
-      "id": "Math_Teacher",
-      "category": "School",
-      "hat": "hair",
-      "accessories": [
-        "glasses",
-        "tie",
-        "mustache"
-      ],
-      "defaultFace": "Angry",
-      "tags": [
-        "teacher",
-        "school",
-        "strict"
-      ]
-    },
-    {
-      "id": "Principal",
-      "category": "School",
-      "hat": "bald_sides",
-      "accessories": [
-        "glasses",
-        "bowtie"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "principal",
-        "school",
-        "boss"
-      ]
-    },
-    {
-      "id": "Sports_Captain",
-      "category": "School",
-      "hat": "cap",
-      "accessories": [
-        "badge"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "sports",
-        "school",
-        "captain"
-      ]
-    },
-    {
-      "id": "Naughty_Kid",
-      "category": "School",
-      "hat": "cap_back",
-      "accessories": [],
-      "defaultFace": "Tongue",
-      "tags": [
-        "kid",
-        "funny",
-        "prank"
-      ]
-    },
-    {
-      "id": "Police",
-      "category": "Jobs",
-      "hat": "none",
-      "accessories": [
-        "police_hat",
-        "badge",
-        "tie"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "police",
-        "cop",
-        "city"
-      ]
-    },
-    {
-      "id": "Traffic_Police",
-      "category": "Jobs",
-      "hat": "none",
-      "accessories": [
-        "police_hat",
-        "vest"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "traffic",
-        "police",
-        "road"
-      ]
-    },
-    {
-      "id": "SWAT_Officer",
-      "category": "Jobs",
-      "hat": "helmet",
-      "accessories": [
-        "armor_plate"
-      ],
-      "defaultFace": "Angry",
-      "tags": [
-        "swat",
-        "police",
-        "action"
-      ]
-    },
-    {
-      "id": "Firefighter",
-      "category": "Jobs",
-      "hat": "helmet",
-      "accessories": [
-        "vest",
-        "oxygen_tank"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "fire",
-        "rescue",
-        "hero"
-      ]
-    },
-    {
-      "id": "Doctor",
-      "category": "Jobs",
-      "hat": "hair",
-      "accessories": [
-        "stethoscope",
-        "medcross"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "doctor",
-        "hospital",
-        "medical"
-      ]
-    },
-    {
-      "id": "Nurse",
-      "category": "Jobs",
-      "hat": "ponytail",
-      "accessories": [
-        "medcross"
-      ],
-      "defaultFace": "Cute",
-      "tags": [
-        "nurse",
-        "hospital",
-        "medical"
-      ]
-    },
-    {
-      "id": "Surgeon",
-      "category": "Jobs",
-      "hat": "beanie",
-      "accessories": [
-        "glasses",
-        "medcross"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "surgeon",
-        "hospital"
-      ]
-    },
-    {
-      "id": "Chef",
-      "category": "Jobs",
-      "hat": "none",
-      "accessories": [
-        "chef_hat",
-        "apron",
-        "mustache"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "chef",
-        "cook",
-        "hotel"
-      ]
-    },
-    {
-      "id": "Waiter",
-      "category": "Jobs",
-      "hat": "hair",
-      "accessories": [
-        "bowtie",
-        "apron"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "waiter",
-        "restaurant"
-      ]
-    },
-    {
-      "id": "Delivery_Boy",
-      "category": "Jobs",
-      "hat": "cap",
-      "accessories": [
-        "backpack"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "delivery",
-        "rider",
-        "food"
-      ]
-    },
-    {
-      "id": "Construction_Worker",
-      "category": "Jobs",
-      "hat": "helmet",
-      "accessories": [
-        "vest"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "worker",
-        "builder",
-        "city"
-      ]
-    },
-    {
-      "id": "Mechanic",
-      "category": "Jobs",
-      "hat": "cap",
-      "accessories": [
-        "mustache"
-      ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "mechanic",
-        "garage",
-        "car"
-      ]
-    },
-    {
-      "id": "Cricketer",
-      "category": "Sports",
-      "hat": "cap",
-      "accessories": [
-        "bat"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "cricket",
-        "india",
-        "sports"
-      ]
-    },
-    {
-      "id": "Footballer",
-      "category": "Sports",
-      "hat": "spiky",
-      "accessories": [],
-      "defaultFace": "Happy",
-      "tags": [
-        "football",
-        "soccer",
-        "sports"
-      ]
-    },
-    {
-      "id": "Boxer",
-      "category": "Sports",
-      "hat": "spiky",
-      "accessories": [
-        "boxing_gloves"
-      ],
-      "defaultFace": "Rage",
-      "tags": [
-        "boxer",
-        "fight",
-        "ring"
-      ]
-    },
-    {
-      "id": "Karate_Master",
-      "category": "Sports",
-      "hat": "hair",
-      "accessories": [
-        "beard"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "karate",
-        "martial",
-        "sensei"
-      ]
-    },
-    {
-      "id": "Gym_Bro",
-      "category": "Sports",
-      "hat": "spiky",
-      "accessories": [
-        "headphones"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "gym",
-        "fitness",
-        "strong"
-      ]
-    },
-    {
-      "id": "Runner",
-      "category": "Sports",
-      "hat": "ponytail",
-      "accessories": [],
-      "defaultFace": "Happy",
-      "tags": [
-        "runner",
-        "athlete"
-      ]
-    },
-    {
-      "id": "Cyclist",
-      "category": "Sports",
-      "hat": "helmet",
-      "accessories": [
-        "glasses"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "cyclist",
-        "race"
-      ]
-    },
-    {
-      "id": "Swimmer",
-      "category": "Sports",
-      "hat": "beanie",
-      "accessories": [
-        "glasses"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "swimmer",
-        "beach",
-        "pool"
-      ]
-    },
-    {
-      "id": "Gangster_Boss",
-      "category": "Action",
-      "hat": "tophat",
-      "accessories": [
-        "gold_chain",
-        "mustache"
-      ],
-      "defaultFace": "Smirk",
+      "id": "the_gangster",
+      "name": "The Gangster",
+      "type": "glb",
+      "gender": "male",
+      "heightCm": 201,
+      "path": "characters/the_gangster/The_Gangster.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/The_Gangster.glb",
+      "previewPath": "characters/the_gangster/preview.png",
+      "paramsPath": "characters/the_gangster/The_Gangster.params.json",
+      "rigPath": "characters/the_gangster/The_Gangster.rig.json",
+      "propsPath": "characters/the_gangster/props/",
+      "props": {
+        "ladder": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/props/The_Gangster_ladder.glb",
+        "obstacle": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/props/The_Gangster_obstacle.glb",
+        "ledge": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/props/The_Gangster_ledge.glb",
+        "cover": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/props/The_Gangster_cover.glb",
+        "football": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster/props/The_Gangster_football.glb"
+      },
+      "animations": 261,
+      "rig": "Mixamo-style bone names, 164 bones, A-pose",
+      "facing": "+Z",
+      "upAxis": "+Y",
+      "targetHeight": 2.01,
+      "groundY": 0,
       "tags": [
         "gangster",
-        "mafia",
-        "villain"
-      ]
-    },
-    {
-      "id": "Bank_Robber",
-      "category": "Action",
-      "hat": "beanie",
-      "accessories": [
-        "ninja_mask",
-        "backpack"
+        "street",
+        "cuban chain",
+        "cap"
       ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "robber",
-        "thief",
-        "chase"
-      ]
+      "rawUrl": "https://raw.githubusercontent.com/jack12554/Roblox-video-creator/main/characters/the_gangster/The_Gangster.glb"
     },
     {
-      "id": "Secret_Agent",
-      "category": "Action",
-      "hat": "hair",
-      "accessories": [
-        "tie"
+      "id": "the_gangster_v1",
+      "name": "The Gangster (v1, older export)",
+      "type": "glb",
+      "gender": "male",
+      "heightCm": 201,
+      "path": "characters/the_gangster_v1/The_Gangster.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/The_Gangster.glb",
+      "previewPath": "characters/the_gangster_v1/preview.png",
+      "paramsPath": "characters/the_gangster_v1/The_Gangster.params.json",
+      "rigPath": "characters/the_gangster_v1/The_Gangster.rig.json",
+      "propsPath": "characters/the_gangster_v1/props/",
+      "props": {
+        "ladder": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/props/The_Gangster_ladder.glb",
+        "obstacle": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/props/The_Gangster_obstacle.glb",
+        "ledge": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/props/The_Gangster_ledge.glb",
+        "cover": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/props/The_Gangster_cover.glb",
+        "football": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_gangster_v1/props/The_Gangster_football.glb"
+      },
+      "animations": 261,
+      "rig": "Mixamo-style bone names, 164 bones, A-pose",
+      "facing": "+Z",
+      "upAxis": "+Y",
+      "targetHeight": 2.01,
+      "groundY": 0,
+      "tags": [
+        "gangster",
+        "older-version"
       ],
-      "defaultFace": "Cool",
-      "tags": [
-        "spy",
-        "agent",
-        "suit"
-      ]
+      "rawUrl": "https://raw.githubusercontent.com/jack12554/Roblox-video-creator/main/characters/the_gangster_v1/The_Gangster.glb"
     },
     {
-      "id": "Ninja",
-      "category": "Action",
-      "hat": "none",
-      "accessories": [
-        "ninja_mask",
-        "katana"
+      "id": "the_footballer",
+      "name": "The Footballer",
+      "type": "glb",
+      "gender": "male",
+      "heightCm": 174,
+      "path": "characters/the_footballer/The_Footballer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/The_Footballer.glb",
+      "previewPath": "characters/the_footballer/preview.png",
+      "paramsPath": "characters/the_footballer/The_Footballer.params.json",
+      "rigPath": "characters/the_footballer/The_Footballer.rig.json",
+      "propsPath": "characters/the_footballer/props/",
+      "props": {
+        "ladder": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/props/The_Footballer_ladder.glb",
+        "obstacle": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/props/The_Footballer_obstacle.glb",
+        "ledge": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/props/The_Footballer_ledge.glb",
+        "cover": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/props/The_Footballer_cover.glb",
+        "football": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_footballer/props/The_Footballer_football.glb"
+      },
+      "animations": 261,
+      "rig": "Mixamo-style bone names, 164 bones, A-pose",
+      "facing": "+Z",
+      "upAxis": "+Y",
+      "targetHeight": 1.74,
+      "groundY": 0,
+      "tags": [
+        "football",
+        "sports",
+        "player"
       ],
-      "defaultFace": "Angry",
-      "tags": [
-        "ninja",
-        "stealth",
-        "sword"
-      ]
+      "rawUrl": "https://raw.githubusercontent.com/jack12554/Roblox-video-creator/main/characters/the_footballer/The_Footballer.glb"
     },
     {
-      "id": "Samurai",
-      "category": "Action",
-      "hat": "helmet",
-      "accessories": [
-        "armor_plate",
-        "katana"
-      ],
-      "defaultFace": "Angry",
+      "id": "the_adventurer",
+      "name": "The Adventurer",
+      "type": "glb",
+      "gender": "female",
+      "heightCm": 174,
+      "path": "characters/the_adventurer/The_Adventurer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/The_Adventurer.glb",
+      "previewPath": "characters/the_adventurer/preview.png",
+      "paramsPath": "characters/the_adventurer/The_Adventurer.params.json",
+      "rigPath": "characters/the_adventurer/The_Adventurer.rig.json",
+      "propsPath": "characters/the_adventurer/props/",
+      "props": {
+        "ladder": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/props/The_Adventurer_ladder.glb",
+        "obstacle": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/props/The_Adventurer_obstacle.glb",
+        "ledge": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/props/The_Adventurer_ledge.glb",
+        "cover": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/props/The_Adventurer_cover.glb",
+        "football": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_adventurer/props/The_Adventurer_football.glb"
+      },
+      "animations": 261,
+      "rig": "Mixamo-style bone names, 164 bones, A-pose",
+      "facing": "+Z",
+      "upAxis": "+Y",
+      "targetHeight": 1.74,
+      "groundY": 0,
       "tags": [
-        "samurai",
-        "warrior"
-      ]
-    },
-    {
-      "id": "Soldier",
-      "category": "Action",
-      "hat": "helmet",
-      "accessories": [
-        "vest",
-        "backpack"
-      ],
-      "defaultFace": "Angry",
-      "tags": [
-        "army",
-        "soldier",
-        "military"
-      ]
-    },
-    {
-      "id": "Bodyguard",
-      "category": "Action",
-      "hat": "bald_sides",
-      "accessories": [
-        "tie"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "guard",
-        "security",
-        "vip"
-      ]
-    },
-    {
-      "id": "Hacker",
-      "category": "Action",
-      "hat": "none",
-      "accessories": [
-        "hood",
-        "glasses"
-      ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "hacker",
-        "cyber",
-        "hoodie"
-      ]
-    },
-    {
-      "id": "Superhero",
-      "category": "Fantasy",
-      "hat": "hair",
-      "accessories": [
-        "cape"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "hero",
-        "super",
-        "cape"
-      ]
-    },
-    {
-      "id": "Speed_Hero",
-      "category": "Fantasy",
-      "hat": "helmet",
-      "accessories": [
-        "cape"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "flash",
-        "speed",
-        "hero"
-      ]
-    },
-    {
-      "id": "Iron_Bot",
-      "category": "Fantasy",
-      "hat": "helmet",
-      "accessories": [
-        "armor_plate"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "robot",
-        "mech",
-        "scifi"
-      ]
-    },
-    {
-      "id": "Astronaut",
-      "category": "Fantasy",
-      "hat": "none",
-      "accessories": [
-        "space_helmet"
-      ],
-      "defaultFace": "Starstruck",
-      "tags": [
-        "space",
-        "astronaut"
-      ]
-    },
-    {
-      "id": "Alien",
-      "category": "Fantasy",
-      "hat": "none",
-      "accessories": [
-        "antenna"
-      ],
-      "defaultFace": "Surprised",
-      "tags": [
-        "alien",
-        "ufo",
-        "scifi"
-      ]
-    },
-    {
-      "id": "Wizard",
-      "category": "Fantasy",
-      "hat": "none",
-      "accessories": [
-        "wizard_hat",
-        "beard",
-        "staff"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "wizard",
-        "magic"
-      ]
-    },
-    {
-      "id": "Knight",
-      "category": "Fantasy",
-      "hat": "helmet",
-      "accessories": [
-        "armor_plate",
-        "cape"
-      ],
-      "defaultFace": "Neutral",
-      "tags": [
-        "knight",
-        "castle",
-        "armor"
-      ]
-    },
-    {
-      "id": "Pirate",
-      "category": "Fantasy",
-      "hat": "none",
-      "accessories": [
-        "eyepatch",
-        "beard",
-        "scarf"
-      ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "pirate",
-        "sea",
-        "captain"
-      ]
-    },
-    {
-      "id": "King",
-      "category": "Fantasy",
-      "hat": "crown",
-      "accessories": [
-        "cape",
-        "beard"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "king",
-        "royal",
-        "crown"
-      ]
-    },
-    {
-      "id": "Queen",
-      "category": "Fantasy",
-      "hat": "crown",
-      "accessories": [
-        "cape",
-        "gold_chain"
-      ],
-      "defaultFace": "Love",
-      "tags": [
-        "queen",
-        "royal",
-        "princess"
-      ]
-    },
-    {
-      "id": "Ghost",
-      "category": "Horror",
-      "hat": "none",
-      "accessories": [
-        "hood"
-      ],
-      "defaultFace": "Scared",
-      "tags": [
-        "ghost",
-        "horror",
-        "bhoot"
-      ]
-    },
-    {
-      "id": "Zombie",
-      "category": "Horror",
-      "hat": "spiky",
-      "accessories": [],
-      "defaultFace": "Dead",
-      "tags": [
-        "zombie",
-        "horror",
-        "apocalypse"
-      ]
-    },
-    {
-      "id": "Vampire",
-      "category": "Horror",
-      "hat": "hair",
-      "accessories": [
-        "cape",
-        "bowtie"
-      ],
-      "defaultFace": "Smirk",
-      "tags": [
-        "vampire",
-        "dracula",
-        "horror"
-      ]
-    },
-    {
-      "id": "Skeleton",
-      "category": "Horror",
-      "hat": "none",
-      "accessories": [],
-      "defaultFace": "Dead",
-      "tags": [
-        "skeleton",
-        "horror",
-        "spooky"
-      ]
-    },
-    {
-      "id": "Scary_Clown",
-      "category": "Horror",
-      "hat": "spiky",
-      "accessories": [
-        "clown_nose",
-        "bowtie"
-      ],
-      "defaultFace": "Rage",
-      "tags": [
-        "clown",
-        "horror",
-        "scary"
-      ]
-    },
-    {
-      "id": "Shadow_Entity",
-      "category": "Horror",
-      "hat": "none",
-      "accessories": [
-        "horns",
-        "cape"
-      ],
-      "defaultFace": "Custom",
-      "tags": [
-        "shadow",
-        "demon",
-        "horror"
-      ]
-    },
-    {
-      "id": "YouTuber",
-      "category": "Fun",
-      "hat": "headphones",
-      "accessories": [],
-      "defaultFace": "Starstruck",
-      "tags": [
-        "youtuber",
-        "creator",
-        "vlog"
-      ]
-    },
-    {
-      "id": "Gamer_Pro",
-      "category": "Fun",
-      "hat": "headphones",
-      "accessories": [
-        "glasses"
-      ],
-      "defaultFace": "Big Grin",
-      "tags": [
-        "gamer",
-        "esports",
-        "neon"
-      ]
-    },
-    {
-      "id": "DJ_Star",
-      "category": "Fun",
-      "hat": "headphones",
-      "accessories": [
-        "gold_chain"
-      ],
-      "defaultFace": "Cool",
-      "tags": [
-        "dj",
-        "music",
-        "party"
-      ]
-    },
-    {
-      "id": "Rockstar",
-      "category": "Fun",
-      "hat": "spiky",
-      "accessories": [
-        "gold_chain"
-      ],
-      "defaultFace": "Tongue",
-      "tags": [
-        "rock",
-        "singer",
-        "music"
-      ]
-    },
-    {
-      "id": "Tourist",
-      "category": "Fun",
-      "hat": "cap",
-      "accessories": [
-        "backpack",
-        "glasses"
-      ],
-      "defaultFace": "Happy",
-      "tags": [
-        "tourist",
-        "beach",
+        "adventure",
+        "explorer",
         "travel"
-      ]
+      ],
+      "rawUrl": "https://raw.githubusercontent.com/jack12554/Roblox-video-creator/main/characters/the_adventurer/The_Adventurer.glb"
     },
     {
-      "id": "Santa_Claus",
-      "category": "Fun",
-      "hat": "none",
-      "accessories": [
-        "santa_hat",
-        "beard"
-      ],
-      "defaultFace": "Laugh",
+      "id": "the_explorer",
+      "name": "The Explorer",
+      "type": "glb",
+      "gender": "female",
+      "heightCm": 166,
+      "path": "characters/the_explorer/The_Explorer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/The_Explorer.glb",
+      "previewPath": "characters/the_explorer/preview.png",
+      "paramsPath": "characters/the_explorer/The_Explorer.params.json",
+      "rigPath": "characters/the_explorer/The_Explorer.rig.json",
+      "propsPath": "characters/the_explorer/props/",
+      "props": {
+        "ladder": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/props/The_Explorer_ladder.glb",
+        "obstacle": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/props/The_Explorer_obstacle.glb",
+        "ledge": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/props/The_Explorer_ledge.glb",
+        "cover": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/props/The_Explorer_cover.glb",
+        "football": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/characters/the_explorer/props/The_Explorer_football.glb"
+      },
+      "animations": 261,
+      "rig": "Mixamo-style bone names, 164 bones, A-pose",
+      "facing": "+Z",
+      "upAxis": "+Y",
+      "targetHeight": 1.66,
+      "groundY": 0,
       "tags": [
-        "santa",
-        "christmas",
-        "fun"
-      ]
+        "explorer",
+        "girl"
+      ],
+      "rawUrl": "https://raw.githubusercontent.com/jack12554/Roblox-video-creator/main/characters/the_explorer/The_Explorer.glb"
     }
   ]
 }
