@@ -839,7 +839,7 @@
         ],
         "note": "2 minor skin bindings on Bone; no baked animations"
       },
-      "note": "Plain PBR materials (source FBX referenced external textures that were not provided; 1x1 placeholders removed). Model units ~ metres (17.79 m long including pitot tube). Landing gear deployed.",
+      "note": "No image textures (source FBX only had missing external paths). Hand-assigned PBR materials: natural aluminium airframe, transparent canopy glass (alpha 0.42, BLEND), dark radome, black rubber rear tyres, dark cockpit/seat, white AIM-9 missiles, burnt-titanium engine. Model units ~ metres (17.79 m long including pitot tube). Landing gear deployed.",
       "tags": [
         "aircraft",
         "fighter",
@@ -849,7 +849,8 @@
         "lockheed",
         "military",
         "warplane"
-      ]
+      ],
+      "paintedMaterials": true
     },
     {
       "id": "su57_felon",
@@ -863,7 +864,7 @@
       "forwardAxis": "+Z (nose)",
       "origin": "centre of airframe footprint, y=0 at lowest point",
       "textured": false,
-      "note": "Plain PBR materials (source FBX referenced external textures that were not provided; 1x1 placeholders removed). Duplicate lower copy in source FBX removed. Gear-up / in-flight configuration (~17.17 m model length; scale with targetLength=19.8 m for real size).",
+      "note": "No image textures (source FBX only had missing external paths). Hand-assigned PBR materials: grey-blue airframe paint, transparent dark canopy glass (alpha 0.42, BLEND), titanium engine nozzles, black cockpit parts. Duplicate lower copy in source FBX removed. Gear-up / in-flight configuration (~17.17 m model length; scale with targetLength=19.8 m for real size).",
       "tags": [
         "aircraft",
         "fighter",
@@ -874,7 +875,8 @@
         "stealth",
         "military",
         "warplane"
-      ]
+      ],
+      "paintedMaterials": true
     },
     {
       "id": "lockheed_jet",
@@ -889,13 +891,67 @@
       "origin": "centre of landing gear footprint, y=0 on ground",
       "textured": false,
       "scaleNote": "Model raw size is ~3.98 m long (~1:4.75 scale); scale uniformly with THREE.Box3 to targetLength=18.9 m for full-size fighter jet.",
-      "note": "Plain dark materials (no textures in source FBX). Rotated 180 deg around Y so nose faces +Z. Landing gear deployed.",
+      "note": "No image textures in source FBX. Hand-assigned PBR materials: dark blue-grey stealth paint, dark nose, amber tinted transparent canopy (alpha 0.45, BLEND), gunmetal gear/engine. Rotated 180 deg around Y so nose faces +Z. Landing gear deployed.",
       "tags": [
         "aircraft",
         "fighter",
         "jet",
         "lockheed",
         "stealth",
+        "military",
+        "warplane"
+      ],
+      "paintedMaterials": true
+    },
+    {
+      "id": "f22_raptor",
+      "name": "Lockheed Martin F-22 Raptor",
+      "type": "glb",
+      "category": "fighter",
+      "path": "aircraft/fighters/f22_raptor.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/fighters/f22_raptor.glb",
+      "groundY": 0,
+      "targetLength": 18.9,
+      "targetHeight": 5.08,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": false,
+      "paintedMaterials": true,
+      "note": "No image textures (source GLB had none). Uses the source's own per-part coloured PBR materials (27 after de-duplication), body panels darkened to F-22 grey, transparent tinted canopy (BLEND). Raw size ~10.15 m long x 7.48 m span (~1:1.86 scale); scale uniformly to targetLength=18.9 m for real size. Rotated 90 deg about Y so nose faces +Z; landing gear deployed; source light nodes removed.",
+      "tags": [
+        "aircraft",
+        "fighter",
+        "jet",
+        "f22",
+        "raptor",
+        "lockheed",
+        "stealth",
+        "military",
+        "warplane"
+      ]
+    },
+    {
+      "id": "su30mk",
+      "name": "Sukhoi Su-30MK Flanker",
+      "type": "glb",
+      "category": "fighter",
+      "path": "aircraft/fighters/su30mk.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/fighters/su30mk.glb",
+      "groundY": 0,
+      "targetLength": 21.9,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of airframe footprint, y=0 at lowest point",
+      "textured": true,
+      "textureNote": "Generated texture, not from original artist. Source GLB/.max had no image textures, so planar UVs (4 m per tile) were created and two embedded 1024 px JPEG textures applied: grey-blue camo on airframe top/sides (su30_camo_top) and light grey underside (su30_camo_under), both with panel lines. Other parts use plain PBR materials (nozzles titanium, dark radome, transparent tinted canopy).",
+      "note": "Raw size 22.14 m long x 14.87 m span x 5.35 m high (about real size; scale ~0.99 to reach targetLength 21.9 m). In-flight configuration, no landing gear in source. Rotated 180 deg about Y so nose faces +Z. 40,717 triangles, no animation or skin.",
+      "tags": [
+        "aircraft",
+        "fighter",
+        "jet",
+        "su30",
+        "su30mk",
+        "flanker",
+        "sukhoi",
         "military",
         "warplane"
       ]

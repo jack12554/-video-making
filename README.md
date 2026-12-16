@@ -10,7 +10,7 @@ Roblox-video-creator/
 ├── README.md             # Guide for humans & AI agents
 ├── maps/                 # Complete 3D worlds (.js)
 ├── weapons/              # missiles/ (AGM-65, RGM-84, Mace, rocket) + launchers/ (Hawk rigged, Mace trailer/truck/complete)
-├── aircraft/             # fighters/ (F-104 Starfighter, Su-57 Felon, Lockheed Jet; see aircraft/README.md)
+├── aircraft/             # fighters/ (F-104 Starfighter, Su-57 Felon, Lockheed Jet, F-22 Raptor, Su-30MK; see aircraft/README.md)
 ├── characters/           # rigged GLB characters, 261 animations each (see characters/README.md + animations.json)
 ├── buildings/            # Houses, schools, shops, towers (.glb or .js)
 ├── vehicles/             # Cars, buses, bikes, planes (.glb or .js)

@@ -3,9 +3,11 @@
 ```text
 aircraft/
 └── fighters/
-    ├── f104_starfighter.glb   # Lockheed F-104 Starfighter (~17.79 m incl. pitot, targetLength 16.66 m, gear down, plain PBR)
-    ├── su57_felon.glb         # Sukhoi Su-57 Felon (~17.17 m, targetLength 19.8 m, gear up / in-flight, plain PBR)
-    └── lockheed_jet.glb       # Lockheed Fighter Jet (~3.98 m raw, scale to targetLength 18.9 m, gear down, plain dark materials)
+    ├── f104_starfighter.glb   # Lockheed F-104 Starfighter (~17.79 m incl. pitot, targetLength 16.66 m, gear down, painted PBR materials)
+    ├── su57_felon.glb         # Sukhoi Su-57 Felon (~17.17 m, targetLength 19.8 m, gear up / in-flight, painted PBR materials)
+    ├── lockheed_jet.glb       # Lockheed Fighter Jet (~3.98 m raw, scale to targetLength 18.9 m, gear down, painted PBR materials)
+    ├── f22_raptor.glb         # Lockheed Martin F-22 Raptor (~10.15 m raw, scale to targetLength 18.9 m, gear down, coloured PBR materials)
+    └── su30mk.glb             # Sukhoi Su-30MK Flanker (~22.14 m, targetLength 21.9 m, in-flight, generated camo texture)
 ```
 
 ## Conventions
