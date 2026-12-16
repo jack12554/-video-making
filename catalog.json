@@ -1461,9 +1461,35 @@
         "military",
         "warplane"
       ]
+    },
+    {
+      "id": "apex_cargo_a770f_v2",
+      "name": "Apex Cargo A770F v2 (Widebody Freighter)",
+      "type": "glb",
+      "category": "cargo_aircraft",
+      "path": "aircraft/cargo/apex_cargo_a770f_v2.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/cargo/apex_cargo_a770f_v2.glb",
+      "groundY": 0,
+      "targetLength": 64.5,
+      "targetHeight": 18.65,
+      "wingspan": 64.9,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": true,
+      "note": "Real-world scale widebody cargo jet (64.5 m long, 64.9 m wingspan, 18.65 m tall), landing gear deployed, nose facing +Z. 12 PBR textures optimised to max 1024px (JPEG q85 albedo, PNG normal/metallic-roughness). No baked animations or skin.",
+      "tags": [
+        "aircraft",
+        "plane",
+        "cargo",
+        "freighter",
+        "jet",
+        "airliner",
+        "widebody",
+        "a770f"
+      ]
     }
   ],
-  "aircraftNote": "Folders: aircraft/fighters/. All fighters face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
+  "aircraftNote": "Folders: aircraft/fighters/ and aircraft/cargo/. All aircraft face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
   "drones": [
     {
       "id": "mq9_reaper",
@@ -1603,5 +1629,52 @@
       ]
     }
   ],
-  "dronesNote": "Folder: drones/. All drones and drone sensors face +Z (nose/front/lens), +Y up, y=0 at lowest point. Use targetLength or targetHeight (m) with THREE.Box3 to auto-fit to real-world size."
+  "dronesNote": "Folder: drones/. All drones and drone sensors face +Z (nose/front/lens), +Y up, y=0 at lowest point. Use targetLength or targetHeight (m) with THREE.Box3 to auto-fit to real-world size.",
+  "space": [
+    {
+      "id": "globe",
+      "name": "3D Globe (with Studio Backdrop)",
+      "type": "glb",
+      "category": "space",
+      "path": "space/globe.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/space/globe.glb",
+      "groundY": 0,
+      "targetHeight": 2.0,
+      "forwardAxis": "+Z",
+      "textured": false,
+      "note": "Converted from OBJ without .mtl or textures; plain PBR materials applied (ocean-blue globe Material.002 + matte dark studio backdrop Plane Material.004). Raw model is 136.5 x 56.7 x 128.0 units (globe sphere alone is ~16.1 units wide); hide mesh 'Plane' via getObjectByName('Plane') if only the globe is needed, and scale uniformly to targetHeight.",
+      "tags": [
+        "space",
+        "globe",
+        "earth",
+        "planet",
+        "world",
+        "sphere"
+      ]
+    },
+    {
+      "id": "solar_system",
+      "name": "3D Solar System (Sun & 8 Planets)",
+      "type": "glb",
+      "category": "space",
+      "path": "space/solar_system.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/space/solar_system.glb",
+      "groundY": 0,
+      "targetLength": 100.0,
+      "forwardAxis": "+Z",
+      "textured": false,
+      "note": "Converted from OBJ without .mtl or textures; smooth normals computed and 13 distinct plain PBR materials assigned (emissive sun, mercury, venus, earth, translucent clouds & atmosphere, moon, mars, jupiter, saturn, double-sided translucent saturn_ring, uranus, neptune). Raw bounds span X [-12012, +3166] (15,178 units long, off-center); re-center with THREE.Box3 and scale uniformly to targetLength.",
+      "tags": [
+        "space",
+        "solar_system",
+        "planets",
+        "sun",
+        "earth",
+        "saturn",
+        "astronomy",
+        "cosmos"
+      ]
+    }
+  ],
+  "spaceNote": "Folder: space/. Contains celestial/space GLB models (globe, solar_system). Source OBJs had no .mtl/textures, so plain PBR materials are applied; re-center and auto-fit with THREE.Box3."
 }
