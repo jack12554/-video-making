@@ -818,5 +818,88 @@
       ]
     }
   ],
-  "weaponsNote": "Folders: weapons/missiles and weapons/launchers. Each entry has category (missile|launcher|vehicle). Use targetLength (m) or targetHeight to auto-fit with THREE.Box3; entries without a target are already in metres."
+  "weaponsNote": "Folders: weapons/missiles and weapons/launchers. Each entry has category (missile|launcher|vehicle). Use targetLength (m) or targetHeight to auto-fit with THREE.Box3; entries without a target are already in metres.",
+  "aircraft": [
+    {
+      "id": "f104_starfighter",
+      "name": "Lockheed F-104 Starfighter",
+      "type": "glb",
+      "category": "fighter",
+      "path": "aircraft/fighters/f104_starfighter.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/fighters/f104_starfighter.glb",
+      "groundY": 0,
+      "targetLength": 16.66,
+      "targetHeight": 4.11,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": false,
+      "rig": {
+        "skinJoints": [
+          "Bone"
+        ],
+        "note": "2 minor skin bindings on Bone; no baked animations"
+      },
+      "note": "Plain PBR materials (source FBX referenced external textures that were not provided; 1x1 placeholders removed). Model units ~ metres (17.79 m long including pitot tube). Landing gear deployed.",
+      "tags": [
+        "aircraft",
+        "fighter",
+        "jet",
+        "f104",
+        "starfighter",
+        "lockheed",
+        "military",
+        "warplane"
+      ]
+    },
+    {
+      "id": "su57_felon",
+      "name": "Sukhoi Su-57 Felon",
+      "type": "glb",
+      "category": "fighter",
+      "path": "aircraft/fighters/su57_felon.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/fighters/su57_felon.glb",
+      "groundY": 0,
+      "targetLength": 19.8,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of airframe footprint, y=0 at lowest point",
+      "textured": false,
+      "note": "Plain PBR materials (source FBX referenced external textures that were not provided; 1x1 placeholders removed). Duplicate lower copy in source FBX removed. Gear-up / in-flight configuration (~17.17 m model length; scale with targetLength=19.8 m for real size).",
+      "tags": [
+        "aircraft",
+        "fighter",
+        "jet",
+        "su57",
+        "felon",
+        "sukhoi",
+        "stealth",
+        "military",
+        "warplane"
+      ]
+    },
+    {
+      "id": "lockheed_jet",
+      "name": "Lockheed Fighter Jet",
+      "type": "glb",
+      "category": "fighter",
+      "path": "aircraft/fighters/lockheed_jet.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/fighters/lockheed_jet.glb",
+      "groundY": 0,
+      "targetLength": 18.9,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": false,
+      "scaleNote": "Model raw size is ~3.98 m long (~1:4.75 scale); scale uniformly with THREE.Box3 to targetLength=18.9 m for full-size fighter jet.",
+      "note": "Plain dark materials (no textures in source FBX). Rotated 180 deg around Y so nose faces +Z. Landing gear deployed.",
+      "tags": [
+        "aircraft",
+        "fighter",
+        "jet",
+        "lockheed",
+        "stealth",
+        "military",
+        "warplane"
+      ]
+    }
+  ],
+  "aircraftNote": "Folders: aircraft/fighters/. All fighters face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size."
 }
