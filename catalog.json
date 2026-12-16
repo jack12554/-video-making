@@ -957,5 +957,145 @@
       ]
     }
   ],
-  "aircraftNote": "Folders: aircraft/fighters/. All fighters face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size."
+  "aircraftNote": "Folders: aircraft/fighters/. All fighters face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
+  "drones": [
+    {
+      "id": "mq9_reaper",
+      "name": "General Atomics MQ-9 Reaper UCAV",
+      "type": "glb",
+      "category": "ucav",
+      "path": "drones/mq9_reaper.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/drones/mq9_reaper.glb",
+      "groundY": 0,
+      "targetLength": 11.0,
+      "targetHeight": 3.81,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": true,
+      "note": "Textured with USAF 174th ATW (Syracuse) MQ-9 diffuse map (1024px JPEG q85) from Textures.zip via generated MQ-9.mtl. Raw size 10.69 m long x 18.79 m wingspan x 3.79 m high (already near real-world 11 m scale). Rotated +90 deg about Y so nose faces +Z; landing gear deployed.",
+      "tags": [
+        "drone",
+        "uav",
+        "ucav",
+        "mq9",
+        "reaper",
+        "military",
+        "fixed-wing",
+        "surveillance"
+      ]
+    },
+    {
+      "id": "fixedwing_uav",
+      "name": "Twin-Boom Fixed-Wing Reconnaissance UAV (animated)",
+      "type": "glb",
+      "category": "uav",
+      "path": "drones/fixedwing_uav.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/drones/fixedwing_uav.glb",
+      "groundY": 0,
+      "targetLength": 6.5,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of landing gear footprint, y=0 on ground",
+      "textured": false,
+      "paintedMaterials": true,
+      "animations": 8,
+      "animationNames": [
+        "Cube|cAMERAAction",
+        "Cube|Cube.003Action",
+        "Cube.003|cAMERAAction",
+        "Cube.003|Cube.003Action",
+        "Empty|cAMERAAction",
+        "Empty|Cube.003Action",
+        "cAMERA|cAMERAAction",
+        "cAMERA|Cube.003Action"
+      ],
+      "scaleNote": "Raw size 17.52 m long x 30.46 m wingspan x 5.85 m high; scale uniformly with THREE.Box3 to targetLength=6.5 m (typical tactical twin-boom UAV like Bayraktar TB2 / Shadow).",
+      "note": "No image textures (source FBX uses coloured PBR materials). Blender studio floor Plane, Camera, and lights removed. Rotated +90 deg about Y so nose faces +Z. All 8 animations preserved (pusher propeller Cube.003 + gimbal cAMERA) with resample tolerance 0.0001 (max 120 Hz error: 0.197 deg rotation, 0 mm translation).",
+      "tags": [
+        "drone",
+        "uav",
+        "fixed-wing",
+        "twin-boom",
+        "recon",
+        "military",
+        "animated",
+        "gimbal"
+      ]
+    },
+    {
+      "id": "quadcopter_drone",
+      "name": "Camera Quadcopter Drone (Drone_fb)",
+      "type": "glb",
+      "category": "quadcopter",
+      "path": "drones/quadcopter_drone.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/drones/quadcopter_drone.glb",
+      "groundY": 0,
+      "targetHeight": 0.28,
+      "forwardAxis": "+Z (camera front)",
+      "origin": "centre of landing skids, y=0 on ground",
+      "textured": false,
+      "paintedMaterials": true,
+      "scaleNote": "Raw size 192.62 x 80.49 x 115.29 units; scale uniformly with THREE.Box3 to targetHeight=0.28 m for real-world camera quadcopter size.",
+      "note": "Source FBX referenced missing external textures (1x1 placeholder textures stripped); clean PBR materials assigned. Note: FINAL_TEXTURE.rar contained only a UV wireframe template (not a diffuse colour map), so it was not applied.",
+      "tags": [
+        "drone",
+        "quadcopter",
+        "camera-drone",
+        "uav",
+        "multirotor",
+        "fpv"
+      ]
+    },
+    {
+      "id": "cuas_drone",
+      "name": "Counter-UAS Quadcopter Drone",
+      "type": "glb",
+      "category": "quadcopter",
+      "path": "drones/cuas_drone.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/drones/cuas_drone.glb",
+      "groundY": 0,
+      "targetLength": 0.55,
+      "targetHeight": 0.12,
+      "forwardAxis": "+Z (front sensor)",
+      "origin": "centre of frame footprint, y=0 at lowest point",
+      "textured": false,
+      "note": "No image textures (plain dark-grey PBR material from source FBX). Raw size 0.545 m x 0.124 m x 0.549 m (already in real-world metres). Welded and simplified from 611k unindexed triangles (~63 MB) down to 181,701 triangles (~12.5 MB) to stay under jsDelivr 50 MB / target 15 MB limit.",
+      "tags": [
+        "drone",
+        "cuas",
+        "quadcopter",
+        "tactical",
+        "military",
+        "uav",
+        "multirotor"
+      ]
+    },
+    {
+      "id": "aselsan_cats_cam",
+      "name": "Aselsan CATS EO/IR Drone Targeting Camera Turret",
+      "type": "glb",
+      "category": "sensor",
+      "path": "drones/aselsan_cats_cam.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/drones/aselsan_cats_cam.glb",
+      "groundY": 0,
+      "targetHeight": 0.52,
+      "forwardAxis": "+Z (lens front)",
+      "origin": "centre of turret footprint, y=0 at bottom of gimbal",
+      "textured": false,
+      "paintedMaterials": true,
+      "scaleNote": "Raw size 3.02 x 3.56 x 2.63 units; scale uniformly with THREE.Box3 to targetHeight=0.52 m for real-world Aselsan CATS turret size (~52 cm tall).",
+      "note": "No image textures (source OBJ had missing .mtl). Generated aselsancatscam.mtl with PBR materials matching the 7 named groups (bodypaaint, blackmetal, plain_metal, caminsidemetal, camlens1, transparent BLEND camglass / camglass.001). Designed to mount under UAVs such as Bayraktar TB2 / Akinci.",
+      "tags": [
+        "drone",
+        "camera",
+        "gimbal",
+        "turret",
+        "aselsan",
+        "cats",
+        "eoir",
+        "sensor",
+        "military"
+      ]
+    }
+  ],
+  "dronesNote": "Folder: drones/. All drones and drone sensors face +Z (nose/front/lens), +Y up, y=0 at lowest point. Use targetLength or targetHeight (m) with THREE.Box3 to auto-fit to real-world size."
 }
