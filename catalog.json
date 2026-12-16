@@ -479,6 +479,47 @@
         "mountains",
         "logistics"
       ]
+    },
+    {
+      "id": "battle_royale_mega_3d_map",
+      "name": "Apex Continent Mega 3D Battle Royale Map",
+      "type": "glb",
+      "category": "map",
+      "path": "maps/battle_royale_mega_3d_map.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/maps/battle_royale_mega_3d_map.glb",
+      "groundY": 0,
+      "forwardAxis": "+Z",
+      "worldSize": {
+        "width": 4200,
+        "depth": 4200,
+        "height": 181.9,
+        "unit": "m"
+      },
+      "bounds": {
+        "minX": -2100,
+        "maxX": 2100,
+        "minZ": -2100,
+        "maxZ": 2100
+      },
+      "continentBounds": {
+        "minX": -525,
+        "maxX": 525,
+        "minZ": -525,
+        "maxZ": 525
+      },
+      "textured": false,
+      "rendererNote": "Load with THREE.GLTFLoader at scale 1 (already in meters, +Y up, ocean at y=0, terrain peaks at y=171.9). Use camera far >= 5000.",
+      "note": "Converted from OBJ without .mtl, textures, or UVs; plain PBR materials applied (TerrainMaterial, OceanMaterial, StructureMaterial) with computed smooth normals. Contains ContinentTerrain, OceanAndRivers, and 1186 unnamed structure meshes (Mesh_*).",
+      "tags": [
+        "battle_royale",
+        "continent",
+        "island",
+        "ocean",
+        "terrain",
+        "war",
+        "mega_map",
+        "glb"
+      ]
     }
   ],
   "characters": [

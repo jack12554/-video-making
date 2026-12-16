@@ -8,7 +8,7 @@ AI-ready 3D asset library for generating Three.js animated scenes and videos (16
 Roblox-video-creator/
 ├── catalog.json          # Master index of all assets (always read this first!)
 ├── README.md             # Guide for humans & AI agents
-├── maps/                 # Complete 3D worlds (.js), incl. apex_all_rounder.js (createApexAllRounder; see catalog.json)
+├── maps/                 # Complete 3D worlds (.js & .glb), incl. apex_all_rounder.js & battle_royale_mega_3d_map.glb (see catalog.json)
 ├── weapons/              # missiles/ (AGM-65, RGM-84, Mace, rocket) + launchers/ (Hawk rigged, Mace trailer/truck/complete)
 ├── aircraft/             # fighters/ (F-104 Starfighter, Su-57 Felon, Lockheed Jet, F-22 Raptor, Su-30MK; see aircraft/README.md)
 ├── drones/               # Military & camera drones + EO/IR turret (MQ-9 Reaper, Fixed-Wing UAV, Quadcopter, C-UAS, Aselsan CATS; see drones/README.md)
@@ -51,6 +51,7 @@ When generating a 3D animated video from this repository:
    - `const village = createSundarpurVillage(scene, { timeOfDay: 'golden', weather: 'clear' });` (use `village.getTerrainHeight(x, z)` for ground placement)
    - `const valley = createBorderValley(scene, { renderer, timeOfDay: 'day' });` (5.2km x 3.2km war-zone: use `valley.getTerrainHeight(x, z)`, `valley.cameraPresets`, `valley.update(dt, t)`; needs `logarithmicDepthBuffer: true`, camera far 13500)
    - `const lot = createApexParking(scene, { timeOfDay: 'sunset', includeParkedCars: true });`
+   - `maps/battle_royale_mega_3d_map.glb`: 4.2km x 4.2km Battle Royale continent map (`.glb`); load via `GLTFLoader` at scale `1` (`groundY = 0`, camera `far >= 5000`).
    - Characters are `.glb` files with 261 animations: load with `GLTFLoader` + `AnimationMixer` (see `characters/README.md`; each file is ~15 MB, so the jsDelivr URL works).
 4. **Auto-fit `.glb` models** using `THREE.Box3`: scale uniformly so model height equals `targetHeight` and shift `position.y` so its bounding-box minimum sits cleanly on `groundY`.
 5. **Respect `clearRoadZ`** when placing characters on city roads so background traffic never clips through characters.
