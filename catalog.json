@@ -170,6 +170,256 @@
         "night",
         "sunset"
       ]
+    },
+    {
+      "id": "border_valley",
+      "name": "Mega Border Valley 5.2km x 3.2km (War Zone: DMZ Border, Bases, Cities, Villages, Mountains)",
+      "type": "js",
+      "path": "maps/border_valley.js",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/maps/border_valley.js",
+      "initFunction": "createBorderValley",
+      "groundY": 0.5,
+      "hasTerrainHeightFn": true,
+      "worldSize": {
+        "width": 5200,
+        "depth": 3200,
+        "unit": "m"
+      },
+      "bounds": {
+        "minX": -2600,
+        "maxX": 2600,
+        "minZ": -1600,
+        "maxZ": 1600
+      },
+      "rendererNote": "Use camera near=4 far=13500 and WebGLRenderer({logarithmicDepthBuffer:true}); pass { renderer } in options for anisotropy.",
+      "options": {
+        "renderer": "THREE.WebGLRenderer (optional)",
+        "timeOfDay": "day | night",
+        "addLights": true,
+        "setAtmosphere": true
+      },
+      "timeModes": [
+        "day",
+        "night"
+      ],
+      "animated": [
+        "6 patrolling jets",
+        "6 helicopter rotors",
+        "warm window glow"
+      ],
+      "api": [
+        "root",
+        "getTerrainHeight(x,z)",
+        "setTimeOfDay(mode)",
+        "update(dt,elapsed)",
+        "cameraPresets",
+        "landmarks"
+      ],
+      "cameraPresets": {
+        "overview": {
+          "target": [
+            0,
+            20,
+            0
+          ],
+          "yaw": 0,
+          "pitch": 0.52,
+          "dist": 3350
+        },
+        "border": {
+          "target": [
+            0,
+            16,
+            0
+          ],
+          "yaw": -0.62,
+          "pitch": 0.28,
+          "dist": 280
+        },
+        "westAirbase": {
+          "target": [
+            -720,
+            12,
+            -560
+          ],
+          "yaw": 0.58,
+          "pitch": 0.36,
+          "dist": 460
+        },
+        "westBases": {
+          "target": [
+            -560,
+            12,
+            390
+          ],
+          "yaw": 0.45,
+          "pitch": 0.4,
+          "dist": 620
+        },
+        "eastAirbase": {
+          "target": [
+            760,
+            12,
+            560
+          ],
+          "yaw": -0.58,
+          "pitch": 0.36,
+          "dist": 460
+        },
+        "eastBases": {
+          "target": [
+            340,
+            12,
+            -480
+          ],
+          "yaw": -0.5,
+          "pitch": 0.38,
+          "dist": 440
+        },
+        "villages": {
+          "target": [
+            -980,
+            10,
+            -160
+          ],
+          "yaw": 0.55,
+          "pitch": 0.36,
+          "dist": 420
+        },
+        "westCity": {
+          "target": [
+            -1720,
+            60,
+            0
+          ],
+          "yaw": 0.72,
+          "pitch": 0.3,
+          "dist": 960
+        },
+        "eastCity": {
+          "target": [
+            1720,
+            60,
+            0
+          ],
+          "yaw": -0.72,
+          "pitch": 0.3,
+          "dist": 960
+        }
+      },
+      "landmarks": {
+        "borderCheckpoint": {
+          "x": 0,
+          "y": 0.5,
+          "z": 0
+        },
+        "expressHighway": {
+          "x": -1200,
+          "y": 0.5,
+          "z": 0
+        },
+        "westAirbase": {
+          "x": -720,
+          "y": 1,
+          "z": -580
+        },
+        "westTankDivision": {
+          "x": -280,
+          "y": 0.5,
+          "z": 260
+        },
+        "westMissileHQ": {
+          "x": -900,
+          "y": 0.5,
+          "z": 620
+        },
+        "westArtillery": {
+          "x": -260,
+          "y": 0.5,
+          "z": -310
+        },
+        "westLogistics": {
+          "x": -680,
+          "y": 0.5,
+          "z": 150
+        },
+        "eastMissileCitadel": {
+          "x": 340,
+          "y": 0.5,
+          "z": -520
+        },
+        "eastStealthAirfield": {
+          "x": 760,
+          "y": 1,
+          "z": 580
+        },
+        "eastArmoredCamp": {
+          "x": 290,
+          "y": 0.5,
+          "z": 240
+        },
+        "eastArtillery": {
+          "x": 250,
+          "y": 0.5,
+          "z": -180
+        },
+        "eastLogistics": {
+          "x": 760,
+          "y": 0.5,
+          "z": -180
+        },
+        "westCity": {
+          "x": -1720,
+          "y": 0.5,
+          "z": 0
+        },
+        "eastCity": {
+          "x": 1720,
+          "y": 0.5,
+          "z": 0
+        },
+        "villageWestA": {
+          "x": -980,
+          "y": 0.5,
+          "z": -160
+        },
+        "villageWestB": {
+          "x": -540,
+          "y": 0.5,
+          "z": 860
+        },
+        "villageEastA": {
+          "x": 950,
+          "y": 0.5,
+          "z": -680
+        },
+        "villageEastB": {
+          "x": 440,
+          "y": 0.5,
+          "z": 880
+        }
+      },
+      "tags": [
+        "war",
+        "military",
+        "border",
+        "dmz",
+        "airbase",
+        "tanks",
+        "jets",
+        "helicopters",
+        "missiles",
+        "megacity",
+        "skyscrapers",
+        "village",
+        "farms",
+        "mountains",
+        "highway",
+        "checkpoint",
+        "watchtower",
+        "big-map",
+        "terrain"
+      ]
     }
   ],
   "characters": [
@@ -389,5 +639,184 @@
     }
   ],
   "characterCatalogPath": "characters/characters_catalog.json",
-  "characterAnimationsPath": "characters/animations.json"
+  "characterAnimationsPath": "characters/animations.json",
+  "weapons": [
+    {
+      "id": "agm_65_maverick",
+      "name": "AGM-65 Maverick Air-to-Ground Missile",
+      "type": "glb",
+      "category": "missile",
+      "path": "weapons/missiles/agm_65_maverick.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/missiles/agm_65_maverick.glb",
+      "groundY": 0,
+      "targetLength": 2.46,
+      "forwardAxis": "Z (long axis; nose end not verified)",
+      "texture": "none (plain grey material, source texture was not provided)",
+      "origin": "centre",
+      "tags": [
+        "missile",
+        "air-to-ground",
+        "maverick",
+        "weapon",
+        "jet",
+        "aircraft"
+      ]
+    },
+    {
+      "id": "rgm_84_harpoon",
+      "name": "RGM-84 Harpoon Anti-Ship Missile",
+      "type": "glb",
+      "category": "missile",
+      "path": "weapons/missiles/rgm_84_harpoon.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/missiles/rgm_84_harpoon.glb",
+      "groundY": 0,
+      "targetLength": 5.2,
+      "forwardAxis": "Z (long axis; nose end not verified)",
+      "texture": "none (plain light-grey material, source texture was not provided)",
+      "origin": "centre",
+      "tags": [
+        "missile",
+        "anti-ship",
+        "harpoon",
+        "cruise",
+        "weapon",
+        "navy"
+      ]
+    },
+    {
+      "id": "mace_missile",
+      "name": "MGM-13 Mace Cruise Missile (levelled)",
+      "type": "glb",
+      "category": "missile",
+      "path": "weapons/missiles/mace_missile.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/missiles/mace_missile.glb",
+      "groundY": 0,
+      "targetLength": 13.5,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre",
+      "textured": true,
+      "tags": [
+        "missile",
+        "mace",
+        "cruise",
+        "cold-war",
+        "weapon",
+        "big"
+      ],
+      "note": "Standalone, levelled copy. For the missile sitting on its rail use mace_missile_launcher_complete."
+    },
+    {
+      "id": "rocket",
+      "name": "Rocket (textured)",
+      "type": "glb",
+      "category": "missile",
+      "path": "weapons/missiles/rocket.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/missiles/rocket.glb",
+      "groundY": 0,
+      "scaleNote": "model units ~ metres, ~12.6 m long",
+      "orientationNote": "Modelled tilted ~45 degrees in the XY plane (nose up-right); rotate.z to level it",
+      "textured": true,
+      "tags": [
+        "rocket",
+        "missile",
+        "space",
+        "weapon"
+      ]
+    },
+    {
+      "id": "mim_23_hawk_launcher",
+      "name": "MIM-23 Hawk Launcher (rigged)",
+      "type": "glb",
+      "category": "launcher",
+      "path": "weapons/launchers/mim_23_hawk_launcher.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/launchers/mim_23_hawk_launcher.glb",
+      "groundY": 0,
+      "targetHeight": 3.0,
+      "rig": {
+        "skinJoints": [
+          "Root",
+          "Tower_rotation",
+          "Tower_angle",
+          "Tower_cylinder1",
+          "Tower_cylinder2"
+        ],
+        "howTo": "rotate Tower_rotation.y to aim (azimuth), rotate Tower_angle.x to elevate; no baked animations"
+      },
+      "tags": [
+        "launcher",
+        "hawk",
+        "sam",
+        "anti-air",
+        "rigged",
+        "missile",
+        "weapon"
+      ]
+    },
+    {
+      "id": "mace_launch_trailer",
+      "name": "Mace Missile Launch Trailer",
+      "type": "glb",
+      "category": "launcher",
+      "path": "weapons/launchers/mace_launch_trailer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/launchers/mace_launch_trailer.glb",
+      "groundY": 0,
+      "forwardAxis": "+Z",
+      "assemblyGroup": "mace_complete",
+      "assemblyNote": "Same origin/frame as terracruzer_truck and mace_missile_launcher_complete: place all at the same position to assemble",
+      "textured": true,
+      "tags": [
+        "launcher",
+        "trailer",
+        "mace",
+        "missile",
+        "weapon",
+        "military"
+      ]
+    },
+    {
+      "id": "terracruzer_truck",
+      "name": "Terracruzer Tractor Truck (Mace transporter)",
+      "type": "glb",
+      "category": "vehicle",
+      "path": "weapons/launchers/terracruzer_truck.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/launchers/terracruzer_truck.glb",
+      "groundY": 0,
+      "forwardAxis": "+Z (cab front)",
+      "assemblyGroup": "mace_complete",
+      "assemblyNote": "Tows mace_launch_trailer: same frame, place both at the same position",
+      "textured": true,
+      "tags": [
+        "truck",
+        "tractor",
+        "terracruzer",
+        "military",
+        "vehicle",
+        "mace"
+      ]
+    },
+    {
+      "id": "mace_missile_launcher_complete",
+      "name": "Mace Missile + Launch Trailer + Terracruzer Truck (complete, ~18.6 m)",
+      "type": "glb",
+      "category": "launcher",
+      "path": "weapons/launchers/mace_missile_launcher_complete.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/launchers/mace_missile_launcher_complete.glb",
+      "groundY": 0,
+      "forwardAxis": "+Z (cab front)",
+      "targetLength": 18.6,
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": true,
+      "tags": [
+        "launcher",
+        "mace",
+        "missile",
+        "truck",
+        "trailer",
+        "complete",
+        "military",
+        "weapon"
+      ]
+    }
+  ],
+  "weaponsNote": "Folders: weapons/missiles and weapons/launchers. Each entry has category (missile|launcher|vehicle). Use targetLength (m) or targetHeight to auto-fit with THREE.Box3; entries without a target are already in metres."
 }

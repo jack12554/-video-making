@@ -9,6 +9,7 @@ Roblox-video-creator/
 ├── catalog.json          # Master index of all assets (always read this first!)
 ├── README.md             # Guide for humans & AI agents
 ├── maps/                 # Complete 3D worlds (.js)
+├── weapons/              # missiles/ (AGM-65, RGM-84, Mace, rocket) + launchers/ (Hawk rigged, Mace trailer/truck/complete)
 ├── characters/           # rigged GLB characters, 261 animations each (see characters/README.md + animations.json)
 ├── buildings/            # Houses, schools, shops, towers (.glb or .js)
 ├── vehicles/             # Cars, buses, bikes, planes (.glb or .js)
@@ -46,6 +47,7 @@ When generating a 3D animated video from this repository:
 3. **Load `.js` modules** via their `url` (or inline them into a single self-contained HTML file) and call their `initFunction`:
    - `const city = createNeoVistaCity(scene, { timeOfDay: 'day', clearRoadZ: [-10] });`
    - `const village = createSundarpurVillage(scene, { timeOfDay: 'golden', weather: 'clear' });` (use `village.getTerrainHeight(x, z)` for ground placement)
+   - `const valley = createBorderValley(scene, { renderer, timeOfDay: 'day' });` (5.2km x 3.2km war-zone: use `valley.getTerrainHeight(x, z)`, `valley.cameraPresets`, `valley.update(dt, t)`; needs `logarithmicDepthBuffer: true`, camera far 13500)
    - `const lot = createApexParking(scene, { timeOfDay: 'sunset', includeParkedCars: true });`
    - Characters are `.glb` files with 261 animations: load with `GLTFLoader` + `AnimationMixer` (see `characters/README.md`; each file is ~15 MB, so the jsDelivr URL works).
 4. **Auto-fit `.glb` models** using `THREE.Box3`: scale uniformly so model height equals `targetHeight` and shift `position.y` so its bounding-box minimum sits cleanly on `groundY`.
