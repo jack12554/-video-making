@@ -8,7 +8,7 @@ AI-ready 3D asset library for generating Three.js animated scenes and videos (16
 Roblox-video-creator/
 ├── catalog.json          # Master index of all assets (always read this first!)
 ├── README.md             # Guide for humans & AI agents
-├── maps/                 # Complete 3D worlds (.js)
+├── maps/                 # Complete 3D worlds (.js), incl. apex_all_rounder.js (createApexAllRounder; see catalog.json)
 ├── weapons/              # missiles/ (AGM-65, RGM-84, Mace, rocket) + launchers/ (Hawk rigged, Mace trailer/truck/complete)
 ├── aircraft/             # fighters/ (F-104 Starfighter, Su-57 Felon, Lockheed Jet, F-22 Raptor, Su-30MK; see aircraft/README.md)
 ├── drones/               # Military & camera drones + EO/IR turret (MQ-9 Reaper, Fixed-Wing UAV, Quadcopter, C-UAS, Aselsan CATS; see drones/README.md)
