@@ -1322,6 +1322,31 @@
         "military",
         "weapon"
       ]
+    },
+    {
+      "id": "s400_launcher",
+      "name": "S-400 Triumf Missile Launcher (5P85TE2 TEL)",
+      "type": "glb",
+      "category": "launcher",
+      "path": "weapons/launchers/s400_launcher.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/weapons/launchers/s400_launcher.glb",
+      "groundY": 0,
+      "targetLength": 13.2,
+      "targetHeight": 3.8,
+      "forwardAxis": "+Z (cab front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": true,
+      "note": "S-400 8x8 TEL truck with 4 missile canisters in travel position (raw length ~7.98 m; scale to targetLength 13.2 m with THREE.Box3). Added 512px JPEG q85 matte-black rubber tire texture with UVs on all wheels + dark military gunmetal wheel hubs; body uses plain PBR olive-green/dark-steel materials (original Windows texture paths were missing from archive).",
+      "tags": [
+        "s400",
+        "sam",
+        "launcher",
+        "missile",
+        "air-defense",
+        "truck",
+        "military",
+        "weapon"
+      ]
     }
   ],
   "weaponsNote": "Folders: weapons/missiles and weapons/launchers. Each entry has category (missile|launcher|vehicle). Use targetLength (m) or targetHeight to auto-fit with THREE.Box3; entries without a target are already in metres.",
@@ -1487,9 +1512,34 @@
         "widebody",
         "a770f"
       ]
+    },
+    {
+      "id": "b2_spirit",
+      "name": "Northrop B-2 Spirit Stealth Aircraft",
+      "type": "glb",
+      "category": "stealth_aircraft",
+      "path": "aircraft/spirit/b2_spirit.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/aircraft/spirit/b2_spirit.glb",
+      "groundY": 0,
+      "targetLength": 21.0,
+      "targetHeight": 4.18,
+      "wingspan": 51.88,
+      "forwardAxis": "+Z (nose)",
+      "origin": "centre of footprint, y=0 at lowest point",
+      "textured": true,
+      "note": "Low-poly stealth flying-wing aircraft (~51.88 m wingspan, 20.92 m long, 4.18 m tall; real-world scale, nose +Z, in-flight / no landing gear). Generated planar top-down UVs and applied 1024px JPEG q85 dark gunship-grey stealth composite panel texture + glossy dark cockpit canopy.",
+      "tags": [
+        "aircraft",
+        "stealth",
+        "b2",
+        "spirit",
+        "flying-wing",
+        "military",
+        "jet"
+      ]
     }
   ],
-  "aircraftNote": "Folders: aircraft/fighters/ and aircraft/cargo/. All aircraft face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
+  "aircraftNote": "Folders: aircraft/fighters/, aircraft/spirit/, and aircraft/cargo/. All aircraft face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
   "drones": [
     {
       "id": "mq9_reaper",
@@ -1676,5 +1726,60 @@
       ]
     }
   ],
-  "spaceNote": "Folder: space/. Contains celestial/space GLB models (globe, solar_system). Source OBJs had no .mtl/textures, so plain PBR materials are applied; re-center and auto-fit with THREE.Box3."
+  "spaceNote": "Folder: space/. Contains celestial/space GLB models (globe, solar_system). Source OBJs had no .mtl/textures, so plain PBR materials are applied; re-center and auto-fit with THREE.Box3.",
+  "ships": [
+    {
+      "id": "frigate",
+      "name": "Naval Frigate Warship",
+      "type": "glb",
+      "category": "warship",
+      "path": "ships/frigate.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/ships/frigate.glb",
+      "groundY": 0,
+      "targetLength": 135.5,
+      "targetHeight": 34.0,
+      "beam": 17.74,
+      "forwardAxis": "+Z (bow)",
+      "origin": "centre of hull footprint, y=0 at keel bottom",
+      "textured": true,
+      "note": "Real-world scale naval frigate (135.46 m long, 17.74 m beam, 34.0 m tall), rotated 180 deg around Y so bow faces +Z. Keel bottom is at y=0 (waterline sits ~3.04 m above keel, so set position.y = waterY - 3.04 to float at waterline). 4 hull textures optimised from 2048px PNG to 1024px JPEG q85.",
+      "tags": [
+        "ship",
+        "frigate",
+        "warship",
+        "navy",
+        "military",
+        "vessel",
+        "boat",
+        "sea"
+      ]
+    },
+    {
+      "id": "superyacht",
+      "name": "Luxury Superyacht (120m)",
+      "type": "glb",
+      "category": "yacht",
+      "path": "ships/superyacht.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/ships/superyacht.glb",
+      "groundY": 0,
+      "targetLength": 120.2,
+      "targetHeight": 31.86,
+      "beam": 26.38,
+      "forwardAxis": "+Z (bow)",
+      "origin": "centre of hull footprint, y=0 at keel bottom",
+      "textured": true,
+      "note": "Real-world scale 120.2 m luxury superyacht (26.38 m beam, 31.86 m tall), rotated -90 deg around Y so bow faces +Z. Keel bottom is at y=0 (waterline sits ~5.89 m above keel, so set position.y = waterY - 5.89 to float at waterline). Attached T_teak_floor.jpg (M_teak_floor) and Colours-0269-2.jpg (M_fabric-01) at 1024px JPEG q85; hull, chrome, and glass use PBR materials.",
+      "tags": [
+        "ship",
+        "yacht",
+        "superyacht",
+        "luxury",
+        "boat",
+        "vessel",
+        "sea",
+        "ocean"
+      ]
+    }
+  ],
+  "shipsNote": "Folder: ships/. Contains naval and civilian vessels (frigate, superyacht). All ships face +Z (bow), +Y up, origin centred in X/Z with y=0 at keel bottom (shift down by waterline draft to float on water). Already real-world scale in metres."
 }
