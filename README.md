@@ -16,7 +16,7 @@ Roblox-video-creator/
 ├── drones/               # Military & camera drones + EO/IR turret (MQ-9 Reaper, Fixed-Wing UAV, Quadcopter, C-UAS, Aselsan CATS; see drones/README.md)
 ├── characters/           # rigged GLB characters, 261 animations each (see characters/README.md + animations.json)
 ├── buildings/            # Houses, schools, shops, towers (.glb or .js)
-├── vehicles/             # Cars, buses, bikes, planes (.glb or .js)
+├── vehicles/             # Cars & supercars (Audi R8, Lamborghini, McLaren P1 GTR, Mercedes 560 SEL, Nissan GT-R Nismo 2022, Supra, etc.)
 ├── props/                # Trees, furniture, street props (.glb or .js)
 └── examples/             # Starter 16:9 HTML scene template
 ```

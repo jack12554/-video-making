@@ -1123,6 +1123,126 @@
         "apex"
       ],
       "note": "Source/licence unknown (not stored in the file)"
+    },
+    {
+      "id": "audi_r8",
+      "name": "Audi R8 Supercar",
+      "type": "glb",
+      "category": "car",
+      "path": "vehicles/audi_r8.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/vehicles/audi_r8.glb",
+      "groundY": 0,
+      "targetLength": 4.43,
+      "targetHeight": 1.24,
+      "forwardAxis": "+Z (front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": false,
+      "note": "Raw dimensions 19.66 x 12.00 x 44.24 (~10x scale); use targetLength 4.43 m / targetHeight 1.24 m with THREE.Box3 to auto-fit. Clean PBR materials (red body, black tyres, silver rims, tinted glass); no external textures.",
+      "tags": [
+        "car",
+        "audi",
+        "r8",
+        "supercar",
+        "sports",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "nissan_gtr_nismo_2022",
+      "name": "Nissan GT-R Nismo (2022)",
+      "type": "glb",
+      "category": "car",
+      "path": "vehicles/nissan_gtr_nismo_2022.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/vehicles/nissan_gtr_nismo_2022.glb",
+      "groundY": 0,
+      "targetLength": 4.69,
+      "targetHeight": 1.37,
+      "forwardAxis": "+Z (front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": false,
+      "note": "High-detail 2022 GT-R Nismo (kept separate from existing nissan_gtr_nismo.glb). Raw length 3.28 m; use targetLength 4.69 m / targetHeight 1.37 m with THREE.Box3. Missing external textures replaced with plain PBR materials (dark steel rotors, charcoal trim).",
+      "tags": [
+        "car",
+        "nissan",
+        "gtr",
+        "nismo",
+        "2022",
+        "sports",
+        "supercar",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "mercedes_benz_560_sel",
+      "name": "Mercedes-Benz 560 SEL (W126)",
+      "type": "glb",
+      "category": "car",
+      "path": "vehicles/mercedes_benz_560_sel.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/vehicles/mercedes_benz_560_sel.glb",
+      "groundY": 0,
+      "targetLength": 5.16,
+      "targetHeight": 1.44,
+      "forwardAxis": "+Z (front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": false,
+      "note": "Classic W126 luxury sedan (raw length 5.89 m; use targetLength 5.16 m / targetHeight 1.44 m with THREE.Box3). Source archive had no external textures; 1x1 placeholders stripped and replaced with plain PBR materials (matte black tires, chrome mirrors, dark metallic body).",
+      "tags": [
+        "car",
+        "mercedes",
+        "560sel",
+        "w126",
+        "sedan",
+        "classic",
+        "luxury",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "mclaren_p1_gtr_2015",
+      "name": "McLaren P1 GTR (2015)",
+      "type": "glb",
+      "category": "car",
+      "path": "vehicles/mclaren_p1_gtr_2015.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/vehicles/mclaren_p1_gtr_2015.glb",
+      "groundY": 0,
+      "targetLength": 4.64,
+      "targetHeight": 1.18,
+      "forwardAxis": "+Z (front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": true,
+      "note": "Track-spec McLaren P1 GTR (raw length 9.42 m / ~2x scale; use targetLength 4.64 m / targetHeight 1.18 m with THREE.Box3). Removed 4 blueprint reference planes from source FBX and attached 3 textures (carbon fiber, base colors) optimised to 1024px JPEG q85.",
+      "tags": [
+        "car",
+        "mclaren",
+        "p1",
+        "gtr",
+        "hypercar",
+        "race",
+        "supercar",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "lamborghini",
+      "name": "Lamborghini Supercar",
+      "type": "glb",
+      "category": "car",
+      "path": "vehicles/lamborghini.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/vehicles/lamborghini.glb",
+      "groundY": 0,
+      "targetLength": 5.13,
+      "targetHeight": 1.27,
+      "forwardAxis": "+Z (front)",
+      "origin": "centre of wheel footprint, y=0 on ground",
+      "textured": true,
+      "note": "Real-world scale Lamborghini supercar (5.13 m long, 2.44 m wide, 1.27 m tall), nose +Z, wheels at y=0. 5 PBR textures (albedo, metallic-roughness, emissive) compressed from 4096px to 1024px JPEG q85.",
+      "tags": [
+        "car",
+        "lamborghini",
+        "supercar",
+        "sports",
+        "vehicle"
+      ]
     }
   ],
   "props": [
