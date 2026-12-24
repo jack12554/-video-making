@@ -1239,6 +1239,114 @@
         "horror",
         "babylonjs"
       ]
+    },
+    {
+      "id": "animated_soldier",
+      "name": "Animated Soldier (Rigged)",
+      "type": "glb",
+      "path": "characters/animated_soldier.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_soldier.glb",
+      "targetHeight": 1.8,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 2.06,
+      "tags": [
+        "soldier",
+        "military",
+        "rigged",
+        "animated",
+        "character"
+      ]
+    },
+    {
+      "id": "animated_michelle",
+      "name": "Animated Woman (Rigged)",
+      "type": "glb",
+      "path": "characters/animated_michelle.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_michelle.glb",
+      "targetHeight": 1.68,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.13,
+      "tags": [
+        "woman",
+        "girl",
+        "mixamo",
+        "rigged",
+        "animated",
+        "character"
+      ]
+    },
+    {
+      "id": "readyplayer_avatar",
+      "name": "Modern Avatar (Rigged)",
+      "type": "glb",
+      "path": "characters/readyplayer_avatar.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/readyplayer_avatar.glb",
+      "targetHeight": 1.75,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 1.75,
+      "tags": [
+        "avatar",
+        "human",
+        "modern",
+        "rigged",
+        "character"
+      ]
+    },
+    {
+      "id": "rigged_deer",
+      "name": "Rigged Deer (CC0)",
+      "type": "glb",
+      "path": "characters/rigged_deer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/rigged_deer.glb",
+      "targetHeight": 1.35,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.93,
+      "tags": [
+        "deer",
+        "animal",
+        "rigged",
+        "nature",
+        "cc0"
+      ]
+    },
+    {
+      "id": "butterfly_cc0",
+      "name": "Butterfly (CC0)",
+      "type": "glb",
+      "path": "characters/butterfly.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/butterfly.glb",
+      "targetHeight": 0.25,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.27,
+      "tags": [
+        "butterfly",
+        "insect",
+        "nature",
+        "cc0"
+      ]
+    },
+    {
+      "id": "animated_stork",
+      "name": "Animated Flying Stork",
+      "type": "glb",
+      "path": "characters/animated_stork.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_stork.glb",
+      "targetHeight": 0.9,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.07,
+      "tags": [
+        "stork",
+        "bird",
+        "flying",
+        "animated",
+        "animal"
+      ]
     }
   ],
   "buildings": [
@@ -1324,6 +1432,78 @@
         "building",
         "transit",
         "city",
+        "cc0"
+      ]
+    },
+    {
+      "id": "street_food_stall",
+      "name": "Street Food Stall (CC0)",
+      "type": "glb",
+      "path": "buildings/street_food_stall.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/buildings/street_food_stall.glb",
+      "targetHeight": 3.2,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.8,
+      "tags": [
+        "stall",
+        "food",
+        "bazaar",
+        "shop",
+        "building",
+        "cc0"
+      ]
+    },
+    {
+      "id": "market_shop_booth",
+      "name": "Market Shop Booth (CC0)",
+      "type": "glb",
+      "path": "buildings/market_shop_booth.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/buildings/market_shop_booth.glb",
+      "targetHeight": 3.2,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.55,
+      "tags": [
+        "shop",
+        "market",
+        "booth",
+        "building",
+        "cc0"
+      ]
+    },
+    {
+      "id": "grand_entry_gate",
+      "name": "Grand Entry Gate (CC0)",
+      "type": "glb",
+      "path": "buildings/grand_entry_gate.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/buildings/grand_entry_gate.glb",
+      "targetHeight": 4.5,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 2.52,
+      "tags": [
+        "gate",
+        "arch",
+        "entrance",
+        "building",
+        "cc0"
+      ]
+    },
+    {
+      "id": "scifi_aero_station",
+      "name": "Sci-Fi Aero Station (CC0)",
+      "type": "glb",
+      "path": "buildings/scifi_aero_station.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/buildings/scifi_aero_station.glb",
+      "targetHeight": 6.5,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.82,
+      "tags": [
+        "station",
+        "scifi",
+        "building",
         "cc0"
       ]
     }
@@ -1570,6 +1750,60 @@
         "street",
         "babylonjs"
       ]
+    },
+    {
+      "id": "ferrari_458",
+      "name": "Ferrari Sports Car",
+      "type": "glb",
+      "path": "vehicles/ferrari_458.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/ferrari_458.glb",
+      "targetHeight": 1.25,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 1.6,
+      "tags": [
+        "ferrari",
+        "supercar",
+        "sports",
+        "car",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "carbon_bicycle",
+      "name": "Carbon Frame Bicycle",
+      "type": "glb",
+      "path": "vehicles/carbon_bicycle.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/carbon_bicycle.glb",
+      "targetHeight": 1.05,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.24,
+      "tags": [
+        "bicycle",
+        "bike",
+        "cycle",
+        "vehicle"
+      ]
+    },
+    {
+      "id": "wooden_cart",
+      "name": "Village Wooden Cart (CC0)",
+      "type": "glb",
+      "path": "vehicles/wooden_cart.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/wooden_cart.glb",
+      "targetHeight": 1.3,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.89,
+      "tags": [
+        "cart",
+        "wagon",
+        "village",
+        "medieval",
+        "vehicle",
+        "cc0"
+      ]
     }
   ],
   "props": [
@@ -1795,6 +2029,188 @@
         "animated",
         "prop",
         "babylonjs"
+      ]
+    },
+    {
+      "id": "luxury_watch",
+      "name": "Luxury Wrist Watch (PBR)",
+      "type": "glb",
+      "path": "props/luxury_watch.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/luxury_watch.glb",
+      "targetHeight": 0.12,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 1.22,
+      "tags": [
+        "watch",
+        "rolex",
+        "luxury",
+        "prop",
+        "pbr"
+      ]
+    },
+    {
+      "id": "vintage_camera",
+      "name": "Steampunk Vintage Camera",
+      "type": "glb",
+      "path": "props/vintage_camera.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/vintage_camera.glb",
+      "targetHeight": 0.25,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.77,
+      "tags": [
+        "camera",
+        "vintage",
+        "retro",
+        "prop",
+        "pbr"
+      ]
+    },
+    {
+      "id": "coffee_mug",
+      "name": "Coffee Mug",
+      "type": "glb",
+      "path": "props/coffee_mug.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/coffee_mug.glb",
+      "targetHeight": 0.14,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.5,
+      "tags": [
+        "mug",
+        "coffee",
+        "cup",
+        "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "coffee_machine",
+      "name": "Espresso Coffee Machine",
+      "type": "glb",
+      "path": "props/coffee_machine.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/coffee_machine.glb",
+      "targetHeight": 0.45,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 4.56,
+      "tags": [
+        "coffee",
+        "machine",
+        "cafe",
+        "kitchen",
+        "prop"
+      ]
+    },
+    {
+      "id": "venice_mask",
+      "name": "Venice Mystery Mask",
+      "type": "glb",
+      "path": "props/venice_mask.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/venice_mask.glb",
+      "targetHeight": 0.3,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 4.08,
+      "tags": [
+        "mask",
+        "mystery",
+        "horror",
+        "thriller",
+        "prop"
+      ]
+    },
+    {
+      "id": "stylized_tree_01",
+      "name": "Stylized Tree (CC0)",
+      "type": "glb",
+      "path": "props/stylized_tree_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/stylized_tree_01.glb",
+      "targetHeight": 4.8,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 1.13,
+      "tags": [
+        "tree",
+        "nature",
+        "forest",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "retro_mini_pc",
+      "name": "Desk Mini PC (CC0)",
+      "type": "glb",
+      "path": "props/retro_mini_pc.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/retro_mini_pc.glb",
+      "targetHeight": 0.45,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.4,
+      "tags": [
+        "pc",
+        "computer",
+        "desk",
+        "tech",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "wooden_barrel",
+      "name": "Wooden Barrel (CC0)",
+      "type": "glb",
+      "path": "props/wooden_barrel.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/wooden_barrel.glb",
+      "targetHeight": 0.95,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.89,
+      "tags": [
+        "barrel",
+        "wood",
+        "village",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "gold_coin",
+      "name": "Gold Coin (CC0)",
+      "type": "glb",
+      "path": "props/gold_coin.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/gold_coin.glb",
+      "targetHeight": 0.2,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.14,
+      "tags": [
+        "coin",
+        "gold",
+        "money",
+        "reward",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "red_balloon",
+      "name": "Red Balloon (CC0)",
+      "type": "glb",
+      "path": "props/red_balloon.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/red_balloon.glb",
+      "targetHeight": 0.65,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.42,
+      "tags": [
+        "balloon",
+        "party",
+        "horror",
+        "prop",
+        "cc0"
       ]
     }
   ],
@@ -2208,6 +2624,25 @@
         "stunt",
         "propeller",
         "babylonjs"
+      ]
+    },
+    {
+      "id": "aero_airship",
+      "name": "Sci-Fi Airship (CC0)",
+      "type": "glb",
+      "path": "aircraft/aero_airship.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/aircraft/aero_airship.glb",
+      "targetHeight": 5.0,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.43,
+      "tags": [
+        "airship",
+        "blimp",
+        "scifi",
+        "flying",
+        "aircraft",
+        "cc0"
       ]
     }
   ],
