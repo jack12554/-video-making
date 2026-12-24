@@ -3,7 +3,7 @@
   "cdnBase": "https://cdn.jsdelivr.net/gh/jack12554/Roblox-video-creator@main/",
   "threeVersion": "r128",
   "conventions": {
-    "units": "1 unit ≈ 1 meter",
+    "units": "1 unit \u2248 1 meter",
     "upAxis": "+Y",
     "facingAxis": "+Z",
     "groundY": 0,
@@ -985,6 +985,97 @@
         ]
       },
       "note": "Source/licence unknown (not stored in the file)"
+    },
+    {
+      "id": "animated_fox",
+      "name": "Animated Fox (Rigged)",
+      "type": "glb",
+      "path": "characters/animated_fox.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_fox.glb",
+      "targetHeight": 0.85,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.16,
+      "tags": [
+        "fox",
+        "animal",
+        "rigged",
+        "animated",
+        "cc0"
+      ]
+    },
+    {
+      "id": "robot_expressive",
+      "name": "Expressive Robot (14 Anims)",
+      "type": "glb",
+      "path": "characters/robot_expressive.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/robot_expressive.glb",
+      "targetHeight": 1.8,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.44,
+      "tags": [
+        "robot",
+        "character",
+        "rigged",
+        "animated",
+        "scifi",
+        "cc0",
+        "quaternius"
+      ]
+    },
+    {
+      "id": "animated_horse",
+      "name": "Animated Horse",
+      "type": "glb",
+      "path": "characters/animated_horse.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_horse.glb",
+      "targetHeight": 1.65,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.17,
+      "tags": [
+        "horse",
+        "animal",
+        "animated",
+        "nature"
+      ]
+    },
+    {
+      "id": "animated_parrot",
+      "name": "Animated Parrot",
+      "type": "glb",
+      "path": "characters/animated_parrot.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_parrot.glb",
+      "targetHeight": 0.45,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.09,
+      "tags": [
+        "parrot",
+        "bird",
+        "animal",
+        "animated",
+        "flying"
+      ]
+    },
+    {
+      "id": "animated_flamingo",
+      "name": "Animated Flamingo",
+      "type": "glb",
+      "path": "characters/animated_flamingo.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_flamingo.glb",
+      "targetHeight": 1.2,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.07,
+      "tags": [
+        "flamingo",
+        "bird",
+        "animal",
+        "animated",
+        "flying"
+      ]
     }
   ],
   "buildings": [
@@ -1053,6 +1144,25 @@
         "apex"
       ],
       "note": "CC-BY-4.0, credit: Nicholas-3D (https://sketchfab.com/Nicholas01); source: https://sketchfab.com/3d-models/low-poly-houses-free-afc6e8745a4542cba687104cf90d309d"
+    },
+    {
+      "id": "tower_station_01",
+      "name": "Transit Tower Station",
+      "type": "glb",
+      "path": "buildings/tower_station_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/buildings/tower_station_01.glb",
+      "targetHeight": 12.0,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 8.44,
+      "tags": [
+        "station",
+        "tower",
+        "building",
+        "transit",
+        "city",
+        "cc0"
+      ]
     }
   ],
   "vehicles": [
@@ -1243,6 +1353,43 @@
         "sports",
         "vehicle"
       ]
+    },
+    {
+      "id": "metro_train_01",
+      "name": "Metro Train 01",
+      "type": "glb",
+      "path": "vehicles/metro_train_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/metro_train_01.glb",
+      "targetHeight": 3.8,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 2.31,
+      "tags": [
+        "train",
+        "metro",
+        "transit",
+        "vehicle",
+        "cc0",
+        "polygonal-mind"
+      ]
+    },
+    {
+      "id": "milk_delivery_truck",
+      "name": "Delivery Truck (Animated)",
+      "type": "glb",
+      "path": "vehicles/milk_delivery_truck.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/milk_delivery_truck.glb",
+      "targetHeight": 2.6,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.35,
+      "tags": [
+        "truck",
+        "delivery",
+        "animated",
+        "vehicle",
+        "khronos"
+      ]
     }
   ],
   "props": [
@@ -1261,6 +1408,194 @@
         "business",
         "office",
         "prop"
+      ]
+    },
+    {
+      "id": "street_bench_01",
+      "name": "Street Bench",
+      "type": "glb",
+      "path": "props/street_bench_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/street_bench_01.glb",
+      "targetHeight": 0.9,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.56,
+      "tags": [
+        "bench",
+        "seat",
+        "park",
+        "street",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "station_street_light",
+      "name": "Street Lamp Post",
+      "type": "glb",
+      "path": "props/station_street_light.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/station_street_light.glb",
+      "targetHeight": 4.0,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.66,
+      "tags": [
+        "lamp",
+        "streetlight",
+        "light",
+        "city",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "telephone_booth",
+      "name": "Retro Telephone Booth",
+      "type": "glb",
+      "path": "props/telephone_booth.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/telephone_booth.glb",
+      "targetHeight": 2.3,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 0.67,
+      "tags": [
+        "phone",
+        "booth",
+        "street",
+        "city",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "potted_plant_01",
+      "name": "Potted Plant",
+      "type": "glb",
+      "path": "props/potted_plant_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/potted_plant_01.glb",
+      "targetHeight": 1.2,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 2.42,
+      "tags": [
+        "plant",
+        "nature",
+        "pot",
+        "interior",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "boulder_rock_01",
+      "name": "Nature Boulder Rock",
+      "type": "glb",
+      "path": "props/boulder_rock_01.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/boulder_rock_01.glb",
+      "targetHeight": 1.5,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 1.8,
+      "tags": [
+        "rock",
+        "boulder",
+        "nature",
+        "environment",
+        "prop",
+        "cc0"
+      ]
+    },
+    {
+      "id": "vintage_lantern",
+      "name": "Vintage Lantern",
+      "type": "glb",
+      "path": "props/vintage_lantern.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/vintage_lantern.glb",
+      "targetHeight": 0.55,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 9.12,
+      "tags": [
+        "lantern",
+        "light",
+        "horror",
+        "night",
+        "prop",
+        "pbr"
+      ]
+    },
+    {
+      "id": "retro_boombox",
+      "name": "Retro BoomBox",
+      "type": "glb",
+      "path": "props/retro_boombox.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/retro_boombox.glb",
+      "targetHeight": 0.35,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 10.12,
+      "tags": [
+        "boombox",
+        "music",
+        "radio",
+        "retro",
+        "prop",
+        "pbr"
+      ]
+    },
+    {
+      "id": "scifi_damaged_helmet",
+      "name": "Sci-Fi Damaged Helmet",
+      "type": "glb",
+      "path": "props/scifi_damaged_helmet.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/scifi_damaged_helmet.glb",
+      "targetHeight": 0.35,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.6,
+      "tags": [
+        "helmet",
+        "scifi",
+        "space",
+        "prop",
+        "pbr"
+      ]
+    },
+    {
+      "id": "wood_leather_sofa",
+      "name": "Wood & Leather Sofa",
+      "type": "glb",
+      "path": "props/wood_leather_sofa.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/wood_leather_sofa.glb",
+      "targetHeight": 0.9,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 9.64,
+      "tags": [
+        "sofa",
+        "couch",
+        "furniture",
+        "interior",
+        "livingroom",
+        "pbr"
+      ]
+    },
+    {
+      "id": "modern_armchair",
+      "name": "Modern Armchair",
+      "type": "glb",
+      "path": "props/modern_armchair.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/modern_armchair.glb",
+      "targetHeight": 0.85,
+      "groundY": 0,
+      "license": "CC0 / Open-License",
+      "sizeMB": 3.93,
+      "tags": [
+        "chair",
+        "armchair",
+        "furniture",
+        "interior",
+        "pbr"
       ]
     }
   ],
