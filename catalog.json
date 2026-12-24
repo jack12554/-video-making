@@ -520,6 +520,42 @@
         "mega_map",
         "glb"
       ]
+    },
+    {
+      "id": "babylon_village",
+      "name": "3D Village Scene",
+      "type": "glb",
+      "path": "maps/babylon_village.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/maps/babylon_village.glb",
+      "targetHeight": 10.0,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 1.51,
+      "tags": [
+        "village",
+        "map",
+        "environment",
+        "houses",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "valley_village",
+      "name": "Valley Village Scene",
+      "type": "glb",
+      "path": "maps/valley_village.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/maps/valley_village.glb",
+      "targetHeight": 12.0,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 9.05,
+      "tags": [
+        "valley",
+        "village",
+        "map",
+        "environment",
+        "babylonjs"
+      ]
     }
   ],
   "characters": [
@@ -1076,6 +1112,133 @@
         "animated",
         "flying"
       ]
+    },
+    {
+      "id": "hv_girl",
+      "name": "HV Girl (Rigged Animated)",
+      "type": "glb",
+      "path": "characters/hv_girl.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/hv_girl.glb",
+      "targetHeight": 1.72,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 2.78,
+      "tags": [
+        "girl",
+        "character",
+        "rigged",
+        "animated",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "xbot_rigged",
+      "name": "XBot (Mixamo Rigged)",
+      "type": "glb",
+      "path": "characters/xbot_rigged.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/xbot_rigged.glb",
+      "targetHeight": 1.8,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 2.79,
+      "tags": [
+        "robot",
+        "xbot",
+        "mixamo",
+        "rigged",
+        "animated",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "alien_creature",
+      "name": "Alien Creature",
+      "type": "glb",
+      "path": "characters/alien_creature.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/alien_creature.glb",
+      "targetHeight": 1.75,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 15.19,
+      "tags": [
+        "alien",
+        "scifi",
+        "creature",
+        "animated",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "animated_shark",
+      "name": "Animated Shark",
+      "type": "glb",
+      "path": "characters/animated_shark.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_shark.glb",
+      "targetHeight": 1.2,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 14.66,
+      "tags": [
+        "shark",
+        "ocean",
+        "animal",
+        "animated",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "animated_bee",
+      "name": "Animated Flying Bee",
+      "type": "glb",
+      "path": "characters/animated_bee.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/animated_bee.glb",
+      "targetHeight": 0.35,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 15.29,
+      "tags": [
+        "bee",
+        "insect",
+        "flying",
+        "animated",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "rigged_octopus",
+      "name": "Rigged Octopus",
+      "type": "glb",
+      "path": "characters/rigged_octopus.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/rigged_octopus.glb",
+      "targetHeight": 1.4,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 17.62,
+      "tags": [
+        "octopus",
+        "ocean",
+        "creature",
+        "rigged",
+        "babylonjs"
+      ]
+    },
+    {
+      "id": "yeti_monster",
+      "name": "Yeti Monster",
+      "type": "glb",
+      "path": "characters/yeti_monster.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/characters/yeti_monster.glb",
+      "targetHeight": 2.2,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 4.13,
+      "tags": [
+        "yeti",
+        "monster",
+        "snow",
+        "horror",
+        "babylonjs"
+      ]
     }
   ],
   "buildings": [
@@ -1390,6 +1553,23 @@
         "vehicle",
         "khronos"
       ]
+    },
+    {
+      "id": "classic_car_babylon",
+      "name": "Classic Car",
+      "type": "glb",
+      "path": "vehicles/classic_car_babylon.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/vehicles/classic_car_babylon.glb",
+      "targetHeight": 1.45,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 0.16,
+      "tags": [
+        "car",
+        "vehicle",
+        "street",
+        "babylonjs"
+      ]
     }
   ],
   "props": [
@@ -1596,6 +1776,25 @@
         "furniture",
         "interior",
         "pbr"
+      ]
+    },
+    {
+      "id": "exploding_barrel",
+      "name": "Exploding Barrel (Animated)",
+      "type": "glb",
+      "path": "props/exploding_barrel.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/props/exploding_barrel.glb",
+      "targetHeight": 1.0,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 2.76,
+      "tags": [
+        "barrel",
+        "explosion",
+        "action",
+        "animated",
+        "prop",
+        "babylonjs"
       ]
     }
   ],
@@ -1992,6 +2191,24 @@
         "military",
         "jet"
       ]
+    },
+    {
+      "id": "aerobatic_plane",
+      "name": "Aerobatic Stunt Plane",
+      "type": "glb",
+      "path": "aircraft/aerobatic_plane.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/aircraft/aerobatic_plane.glb",
+      "targetHeight": 2.6,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 4.4,
+      "tags": [
+        "plane",
+        "aircraft",
+        "stunt",
+        "propeller",
+        "babylonjs"
+      ]
     }
   ],
   "aircraftNote": "Folders: aircraft/fighters/, aircraft/spirit/, and aircraft/cargo/. All aircraft face +Z (nose), +Y up, y=0 at lowest point. Use targetLength (m) with THREE.Box3 to auto-fit to real-world size.",
@@ -2179,6 +2396,24 @@
         "astronomy",
         "cosmos"
       ]
+    },
+    {
+      "id": "ufo_saucer",
+      "name": "UFO Flying Saucer",
+      "type": "glb",
+      "path": "space/ufo_saucer.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/space/ufo_saucer.glb",
+      "targetHeight": 3.5,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 17.14,
+      "tags": [
+        "ufo",
+        "alien",
+        "space",
+        "scifi",
+        "babylonjs"
+      ]
     }
   ],
   "spaceNote": "Folder: space/. Contains celestial/space GLB models (globe, solar_system). Source OBJs had no .mtl/textures, so plain PBR materials are applied; re-center and auto-fit with THREE.Box3.",
@@ -2233,6 +2468,24 @@
         "vessel",
         "sea",
         "ocean"
+      ]
+    },
+    {
+      "id": "pirate_ship_blackpearl",
+      "name": "Pirate Ship (Black Pearl)",
+      "type": "glb",
+      "path": "ships/pirate_ship_blackpearl.glb",
+      "url": "https://cdn.jsdelivr.net/gh/jack12554/-video-making@main/ships/pirate_ship_blackpearl.glb",
+      "targetHeight": 18.0,
+      "groundY": 0,
+      "license": "BabylonJS Open Assets (Apache-2.0 / CC0)",
+      "sizeMB": 4.6,
+      "tags": [
+        "ship",
+        "pirate",
+        "ocean",
+        "adventure",
+        "babylonjs"
       ]
     }
   ],
